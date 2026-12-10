@@ -1,0 +1,3345 @@
+{
+ "version": 2,
+ "algorithm": "Gradient boosting",
+ "task": "regression",
+ "created_at": "2026-12-10T12:46:32.978984+00:00",
+ "metrics": {
+  "r2": 0.8898548791583873,
+  "mae": 57036.348961412936,
+  "rmse": 89418.51682302795,
+  "mape": 0.11343606152225584,
+  "interval_coverage": 0.7995243757431629,
+  "interval_median_width": 154832.77581749368
+ },
+ "cv": {
+  "algorithm": "Gradient boosting",
+  "cv_r2": 0.8933221179425286,
+  "cv_mae": 57110.3136906885,
+  "cv_rmse": 88925.81042406296
+ },
+ "leaderboard": [
+  {
+   "algorithm": "Gradient boosting",
+   "cv_r2": 0.8933221179425286,
+   "cv_mae": 57110.3136906885,
+   "cv_rmse": 88925.81042406296,
+   "r2": 0.8898548791583873,
+   "mae": 57036.348961412936,
+   "rmse": 89418.51682302795
+  },
+  {
+   "algorithm": "Random forest",
+   "cv_r2": 0.867349500378559,
+   "cv_mae": 61187.15152311179,
+   "cv_rmse": 99161.95592758492,
+   "r2": 0.8673816217680601,
+   "mae": 59912.00768206475,
+   "rmse": 98117.54800111537
+  },
+  {
+   "algorithm": "Ridge regression",
+   "cv_r2": 0.8539437187817083,
+   "cv_mae": 67113.6929947215,
+   "cv_rmse": 104052.07823115701,
+   "r2": 0.8514782301844985,
+   "mae": 67131.7538638335,
+   "rmse": 103834.07251734822
+  }
+ ],
+ "charts": {
+  "scatter": [
+   {
+    "actual": 667000,
+    "predicted": 642443,
+    "residual": 24557
+   },
+   {
+    "actual": 425000,
+    "predicted": 420417,
+    "residual": 4583
+   },
+   {
+    "actual": 825000,
+    "predicted": 885544,
+    "residual": -60544
+   },
+   {
+    "actual": 595000,
+    "predicted": 701159,
+    "residual": -106159
+   },
+   {
+    "actual": 738515,
+    "predicted": 724922,
+    "residual": 13593
+   },
+   {
+    "actual": 810000,
+    "predicted": 782278,
+    "residual": 27722
+   },
+   {
+    "actual": 309000,
+    "predicted": 269780,
+    "residual": 39220
+   },
+   {
+    "actual": 545000,
+    "predicted": 470565,
+    "residual": 74435
+   },
+   {
+    "actual": 570000,
+    "predicted": 642532,
+    "residual": -72532
+   },
+   {
+    "actual": 463000,
+    "predicted": 452372,
+    "residual": 10628
+   },
+   {
+    "actual": 995000,
+    "predicted": 921780,
+    "residual": 73220
+   },
+   {
+    "actual": 389000,
+    "predicted": 449782,
+    "residual": -60782
+   },
+   {
+    "actual": 269950,
+    "predicted": 299889,
+    "residual": -29939
+   },
+   {
+    "actual": 1650000,
+    "predicted": 1104553,
+    "residual": 545447
+   },
+   {
+    "actual": 225000,
+    "predicted": 230892,
+    "residual": -5892
+   },
+   {
+    "actual": 248000,
+    "predicted": 213074,
+    "residual": 34926
+   },
+   {
+    "actual": 379500,
+    "predicted": 400576,
+    "residual": -21076
+   },
+   {
+    "actual": 206000,
+    "predicted": 212088,
+    "residual": -6088
+   },
+   {
+    "actual": 575000,
+    "predicted": 587840,
+    "residual": -12840
+   },
+   {
+    "actual": 386000,
+    "predicted": 410160,
+    "residual": -24160
+   },
+   {
+    "actual": 473000,
+    "predicted": 522460,
+    "residual": -49460
+   },
+   {
+    "actual": 306000,
+    "predicted": 233441,
+    "residual": 72559
+   },
+   {
+    "actual": 1108000,
+    "predicted": 1003417,
+    "residual": 104583
+   },
+   {
+    "actual": 825000,
+    "predicted": 902269,
+    "residual": -77269
+   },
+   {
+    "actual": 1165000,
+    "predicted": 1089848,
+    "residual": 75152
+   },
+   {
+    "actual": 480000,
+    "predicted": 445961,
+    "residual": 34039
+   },
+   {
+    "actual": 335000,
+    "predicted": 329977,
+    "residual": 5023
+   },
+   {
+    "actual": 270000,
+    "predicted": 323237,
+    "residual": -53237
+   },
+   {
+    "actual": 1050000,
+    "predicted": 1124567,
+    "residual": -74567
+   },
+   {
+    "actual": 510000,
+    "predicted": 499336,
+    "residual": 10664
+   },
+   {
+    "actual": 510000,
+    "predicted": 455441,
+    "residual": 54559
+   },
+   {
+    "actual": 656000,
+    "predicted": 657596,
+    "residual": -1596
+   },
+   {
+    "actual": 435000,
+    "predicted": 431640,
+    "residual": 3360
+   },
+   {
+    "actual": 645000,
+    "predicted": 712866,
+    "residual": -67866
+   },
+   {
+    "actual": 249000,
+    "predicted": 243346,
+    "residual": 5654
+   },
+   {
+    "actual": 400000,
+    "predicted": 258456,
+    "residual": 141544
+   },
+   {
+    "actual": 570000,
+    "predicted": 445965,
+    "residual": 124035
+   },
+   {
+    "actual": 520000,
+    "predicted": 515787,
+    "residual": 4213
+   },
+   {
+    "actual": 560000,
+    "predicted": 493021,
+    "residual": 66979
+   },
+   {
+    "actual": 886000,
+    "predicted": 758107,
+    "residual": 127893
+   },
+   {
+    "actual": 250000,
+    "predicted": 323873,
+    "residual": -73873
+   },
+   {
+    "actual": 425000,
+    "predicted": 482609,
+    "residual": -57609
+   },
+   {
+    "actual": 665000,
+    "predicted": 686729,
+    "residual": -21729
+   },
+   {
+    "actual": 354000,
+    "predicted": 379333,
+    "residual": -25333
+   },
+   {
+    "actual": 1400000,
+    "predicted": 1233996,
+    "residual": 166004
+   },
+   {
+    "actual": 435000,
+    "predicted": 448368,
+    "residual": -13368
+   },
+   {
+    "actual": 367500,
+    "predicted": 421571,
+    "residual": -54071
+   },
+   {
+    "actual": 274950,
+    "predicted": 242971,
+    "residual": 31979
+   },
+   {
+    "actual": 775000,
+    "predicted": 986890,
+    "residual": -211890
+   },
+   {
+    "actual": 911100,
+    "predicted": 680399,
+    "residual": 230701
+   },
+   {
+    "actual": 350000,
+    "predicted": 342965,
+    "residual": 7035
+   },
+   {
+    "actual": 620000,
+    "predicted": 578325,
+    "residual": 41675
+   },
+   {
+    "actual": 325000,
+    "predicted": 291019,
+    "residual": 33981
+   },
+   {
+    "actual": 700000,
+    "predicted": 743347,
+    "residual": -43347
+   },
+   {
+    "actual": 1387000,
+    "predicted": 1329632,
+    "residual": 57368
+   },
+   {
+    "actual": 328000,
+    "predicted": 315244,
+    "residual": 12756
+   },
+   {
+    "actual": 319502,
+    "predicted": 359762,
+    "residual": -40260
+   },
+   {
+    "actual": 305950,
+    "predicted": 333092,
+    "residual": -27142
+   },
+   {
+    "actual": 612500,
+    "predicted": 662088,
+    "residual": -49588
+   },
+   {
+    "actual": 660000,
+    "predicted": 637049,
+    "residual": 22951
+   },
+   {
+    "actual": 320000,
+    "predicted": 302318,
+    "residual": 17682
+   },
+   {
+    "actual": 185000,
+    "predicted": 207260,
+    "residual": -22260
+   },
+   {
+    "actual": 583000,
+    "predicted": 623188,
+    "residual": -40188
+   },
+   {
+    "actual": 261950,
+    "predicted": 278180,
+    "residual": -16230
+   },
+   {
+    "actual": 459950,
+    "predicted": 397638,
+    "residual": 62312
+   },
+   {
+    "actual": 565000,
+    "predicted": 611957,
+    "residual": -46957
+   },
+   {
+    "actual": 445000,
+    "predicted": 476785,
+    "residual": -31785
+   },
+   {
+    "actual": 590000,
+    "predicted": 619850,
+    "residual": -29850
+   },
+   {
+    "actual": 424000,
+    "predicted": 437592,
+    "residual": -13592
+   },
+   {
+    "actual": 280000,
+    "predicted": 189616,
+    "residual": 90384
+   },
+   {
+    "actual": 557000,
+    "predicted": 521623,
+    "residual": 35377
+   },
+   {
+    "actual": 628000,
+    "predicted": 514618,
+    "residual": 113382
+   },
+   {
+    "actual": 304950,
+    "predicted": 263747,
+    "residual": 41203
+   },
+   {
+    "actual": 419700,
+    "predicted": 424228,
+    "residual": -4528
+   },
+   {
+    "actual": 700000,
+    "predicted": 340773,
+    "residual": 359227
+   },
+   {
+    "actual": 585000,
+    "predicted": 520614,
+    "residual": 64386
+   },
+   {
+    "actual": 467500,
+    "predicted": 468682,
+    "residual": -1182
+   },
+   {
+    "actual": 286800,
+    "predicted": 294703,
+    "residual": -7903
+   },
+   {
+    "actual": 205000,
+    "predicted": 199488,
+    "residual": 5512
+   },
+   {
+    "actual": 713500,
+    "predicted": 816502,
+    "residual": -103002
+   },
+   {
+    "actual": 895000,
+    "predicted": 619959,
+    "residual": 275041
+   },
+   {
+    "actual": 530000,
+    "predicted": 470502,
+    "residual": 59498
+   },
+   {
+    "actual": 340000,
+    "predicted": 377550,
+    "residual": -37550
+   },
+   {
+    "actual": 295000,
+    "predicted": 326591,
+    "residual": -31591
+   },
+   {
+    "actual": 289950,
+    "predicted": 269447,
+    "residual": 20503
+   },
+   {
+    "actual": 549500,
+    "predicted": 557059,
+    "residual": -7559
+   },
+   {
+    "actual": 455000,
+    "predicted": 481998,
+    "residual": -26998
+   },
+   {
+    "actual": 210500,
+    "predicted": 204355,
+    "residual": 6145
+   },
+   {
+    "actual": 432000,
+    "predicted": 445951,
+    "residual": -13951
+   },
+   {
+    "actual": 700000,
+    "predicted": 704247,
+    "residual": -4247
+   },
+   {
+    "actual": 475000,
+    "predicted": 488680,
+    "residual": -13680
+   },
+   {
+    "actual": 299000,
+    "predicted": 304532,
+    "residual": -5532
+   },
+   {
+    "actual": 600000,
+    "predicted": 587511,
+    "residual": 12489
+   },
+   {
+    "actual": 775000,
+    "predicted": 811144,
+    "residual": -36144
+   },
+   {
+    "actual": 278500,
+    "predicted": 261061,
+    "residual": 17439
+   },
+   {
+    "actual": 833000,
+    "predicted": 872202,
+    "residual": -39202
+   },
+   {
+    "actual": 440000,
+    "predicted": 427328,
+    "residual": 12672
+   },
+   {
+    "actual": 175000,
+    "predicted": 187243,
+    "residual": -12243
+   },
+   {
+    "actual": 355200,
+    "predicted": 376823,
+    "residual": -21623
+   },
+   {
+    "actual": 275000,
+    "predicted": 304872,
+    "residual": -29872
+   },
+   {
+    "actual": 745000,
+    "predicted": 711876,
+    "residual": 33124
+   },
+   {
+    "actual": 333000,
+    "predicted": 435279,
+    "residual": -102279
+   },
+   {
+    "actual": 328000,
+    "predicted": 313631,
+    "residual": 14369
+   },
+   {
+    "actual": 390000,
+    "predicted": 372098,
+    "residual": 17902
+   },
+   {
+    "actual": 625000,
+    "predicted": 642457,
+    "residual": -17457
+   },
+   {
+    "actual": 810000,
+    "predicted": 755776,
+    "residual": 54224
+   },
+   {
+    "actual": 390000,
+    "predicted": 415301,
+    "residual": -25301
+   },
+   {
+    "actual": 340000,
+    "predicted": 347598,
+    "residual": -7598
+   },
+   {
+    "actual": 465000,
+    "predicted": 492761,
+    "residual": -27761
+   },
+   {
+    "actual": 675000,
+    "predicted": 662611,
+    "residual": 12389
+   },
+   {
+    "actual": 327000,
+    "predicted": 340500,
+    "residual": -13500
+   },
+   {
+    "actual": 1475000,
+    "predicted": 1620978,
+    "residual": -145978
+   },
+   {
+    "actual": 532500,
+    "predicted": 585207,
+    "residual": -52707
+   },
+   {
+    "actual": 259900,
+    "predicted": 259123,
+    "residual": 777
+   },
+   {
+    "actual": 405000,
+    "predicted": 434894,
+    "residual": -29894
+   },
+   {
+    "actual": 535000,
+    "predicted": 489622,
+    "residual": 45378
+   },
+   {
+    "actual": 545000,
+    "predicted": 523517,
+    "residual": 21483
+   },
+   {
+    "actual": 521000,
+    "predicted": 450506,
+    "residual": 70494
+   },
+   {
+    "actual": 485000,
+    "predicted": 420230,
+    "residual": 64770
+   },
+   {
+    "actual": 305000,
+    "predicted": 293487,
+    "residual": 11513
+   },
+   {
+    "actual": 575000,
+    "predicted": 432755,
+    "residual": 142245
+   },
+   {
+    "actual": 417250,
+    "predicted": 414135,
+    "residual": 3115
+   },
+   {
+    "actual": 204000,
+    "predicted": 194053,
+    "residual": 9947
+   },
+   {
+    "actual": 257500,
+    "predicted": 254825,
+    "residual": 2675
+   },
+   {
+    "actual": 500000,
+    "predicted": 567131,
+    "residual": -67131
+   },
+   {
+    "actual": 799900,
+    "predicted": 802666,
+    "residual": -2766
+   },
+   {
+    "actual": 330000,
+    "predicted": 371243,
+    "residual": -41243
+   },
+   {
+    "actual": 750000,
+    "predicted": 650341,
+    "residual": 99659
+   },
+   {
+    "actual": 1550000,
+    "predicted": 1300258,
+    "residual": 249742
+   },
+   {
+    "actual": 487028,
+    "predicted": 601372,
+    "residual": -114344
+   },
+   {
+    "actual": 260000,
+    "predicted": 274545,
+    "residual": -14545
+   },
+   {
+    "actual": 492650,
+    "predicted": 460319,
+    "residual": 32331
+   },
+   {
+    "actual": 275000,
+    "predicted": 247149,
+    "residual": 27851
+   },
+   {
+    "actual": 675000,
+    "predicted": 958105,
+    "residual": -283105
+   },
+   {
+    "actual": 430000,
+    "predicted": 491859,
+    "residual": -61859
+   },
+   {
+    "actual": 625000,
+    "predicted": 641151,
+    "residual": -16151
+   },
+   {
+    "actual": 410500,
+    "predicted": 409226,
+    "residual": 1274
+   },
+   {
+    "actual": 347500,
+    "predicted": 316932,
+    "residual": 30568
+   },
+   {
+    "actual": 475000,
+    "predicted": 412114,
+    "residual": 62886
+   },
+   {
+    "actual": 856000,
+    "predicted": 617783,
+    "residual": 238217
+   },
+   {
+    "actual": 550000,
+    "predicted": 553976,
+    "residual": -3976
+   },
+   {
+    "actual": 403500,
+    "predicted": 551056,
+    "residual": -147556
+   },
+   {
+    "actual": 576750,
+    "predicted": 571088,
+    "residual": 5662
+   },
+   {
+    "actual": 373000,
+    "predicted": 334441,
+    "residual": 38559
+   },
+   {
+    "actual": 529999,
+    "predicted": 606624,
+    "residual": -76625
+   },
+   {
+    "actual": 479950,
+    "predicted": 481979,
+    "residual": -2029
+   },
+   {
+    "actual": 193000,
+    "predicted": 182333,
+    "residual": 10667
+   },
+   {
+    "actual": 375000,
+    "predicted": 427119,
+    "residual": -52119
+   },
+   {
+    "actual": 600000,
+    "predicted": 607364,
+    "residual": -7364
+   },
+   {
+    "actual": 375000,
+    "predicted": 420410,
+    "residual": -45410
+   },
+   {
+    "actual": 785000,
+    "predicted": 724813,
+    "residual": 60187
+   },
+   {
+    "actual": 675000,
+    "predicted": 726930,
+    "residual": -51930
+   },
+   {
+    "actual": 445000,
+    "predicted": 491605,
+    "residual": -46605
+   },
+   {
+    "actual": 685000,
+    "predicted": 655911,
+    "residual": 29089
+   },
+   {
+    "actual": 950000,
+    "predicted": 924659,
+    "residual": 25341
+   },
+   {
+    "actual": 375000,
+    "predicted": 479886,
+    "residual": -104886
+   },
+   {
+    "actual": 344950,
+    "predicted": 351797,
+    "residual": -6847
+   },
+   {
+    "actual": 676000,
+    "predicted": 658919,
+    "residual": 17081
+   },
+   {
+    "actual": 1095000,
+    "predicted": 997513,
+    "residual": 97487
+   },
+   {
+    "actual": 369500,
+    "predicted": 326069,
+    "residual": 43431
+   },
+   {
+    "actual": 330000,
+    "predicted": 277707,
+    "residual": 52293
+   },
+   {
+    "actual": 420000,
+    "predicted": 371178,
+    "residual": 48822
+   },
+   {
+    "actual": 605000,
+    "predicted": 560910,
+    "residual": 44090
+   },
+   {
+    "actual": 402500,
+    "predicted": 394011,
+    "residual": 8489
+   },
+   {
+    "actual": 340000,
+    "predicted": 275548,
+    "residual": 64452
+   },
+   {
+    "actual": 857500,
+    "predicted": 871834,
+    "residual": -14334
+   },
+   {
+    "actual": 238000,
+    "predicted": 340393,
+    "residual": -102393
+   },
+   {
+    "actual": 799200,
+    "predicted": 695071,
+    "residual": 104129
+   },
+   {
+    "actual": 740000,
+    "predicted": 604509,
+    "residual": 135491
+   },
+   {
+    "actual": 570000,
+    "predicted": 513359,
+    "residual": 56641
+   },
+   {
+    "actual": 347000,
+    "predicted": 292563,
+    "residual": 54437
+   },
+   {
+    "actual": 858450,
+    "predicted": 916093,
+    "residual": -57643
+   },
+   {
+    "actual": 1100000,
+    "predicted": 937578,
+    "residual": 162422
+   },
+   {
+    "actual": 398000,
+    "predicted": 396872,
+    "residual": 1128
+   },
+   {
+    "actual": 516500,
+    "predicted": 474268,
+    "residual": 42232
+   },
+   {
+    "actual": 250000,
+    "predicted": 219188,
+    "residual": 30812
+   },
+   {
+    "actual": 200000,
+    "predicted": 302155,
+    "residual": -102155
+   },
+   {
+    "actual": 484000,
+    "predicted": 440206,
+    "residual": 43794
+   },
+   {
+    "actual": 160134,
+    "predicted": 201910,
+    "residual": -41776
+   },
+   {
+    "actual": 325000,
+    "predicted": 322682,
+    "residual": 2318
+   },
+   {
+    "actual": 872750,
+    "predicted": 783659,
+    "residual": 89091
+   },
+   {
+    "actual": 825000,
+    "predicted": 870265,
+    "residual": -45265
+   },
+   {
+    "actual": 205000,
+    "predicted": 319271,
+    "residual": -114271
+   },
+   {
+    "actual": 638500,
+    "predicted": 559135,
+    "residual": 79365
+   },
+   {
+    "actual": 478000,
+    "predicted": 486439,
+    "residual": -8439
+   },
+   {
+    "actual": 925000,
+    "predicted": 1093726,
+    "residual": -168726
+   },
+   {
+    "actual": 394950,
+    "predicted": 374856,
+    "residual": 20094
+   },
+   {
+    "actual": 303000,
+    "predicted": 378143,
+    "residual": -75143
+   },
+   {
+    "actual": 325000,
+    "predicted": 336486,
+    "residual": -11486
+   },
+   {
+    "actual": 635000,
+    "predicted": 618562,
+    "residual": 16438
+   },
+   {
+    "actual": 599900,
+    "predicted": 533179,
+    "residual": 66721
+   },
+   {
+    "actual": 273000,
+    "predicted": 285455,
+    "residual": -12455
+   },
+   {
+    "actual": 490000,
+    "predicted": 501055,
+    "residual": -11055
+   },
+   {
+    "actual": 469000,
+    "predicted": 359623,
+    "residual": 109377
+   },
+   {
+    "actual": 650000,
+    "predicted": 683197,
+    "residual": -33197
+   },
+   {
+    "actual": 1058000,
+    "predicted": 940442,
+    "residual": 117558
+   },
+   {
+    "actual": 740000,
+    "predicted": 632750,
+    "residual": 107250
+   },
+   {
+    "actual": 600000,
+    "predicted": 586571,
+    "residual": 13429
+   },
+   {
+    "actual": 302282,
+    "predicted": 471478,
+    "residual": -169196
+   },
+   {
+    "actual": 799950,
+    "predicted": 784552,
+    "residual": 15398
+   },
+   {
+    "actual": 229000,
+    "predicted": 292596,
+    "residual": -63596
+   },
+   {
+    "actual": 487000,
+    "predicted": 438783,
+    "residual": 48217
+   },
+   {
+    "actual": 597000,
+    "predicted": 558001,
+    "residual": 38999
+   },
+   {
+    "actual": 425000,
+    "predicted": 403857,
+    "residual": 21143
+   },
+   {
+    "actual": 377500,
+    "predicted": 397161,
+    "residual": -19661
+   },
+   {
+    "actual": 595000,
+    "predicted": 414775,
+    "residual": 180225
+   },
+   {
+    "actual": 528000,
+    "predicted": 561361,
+    "residual": -33361
+   },
+   {
+    "actual": 285167,
+    "predicted": 289085,
+    "residual": -3918
+   },
+   {
+    "actual": 305000,
+    "predicted": 308562,
+    "residual": -3562
+   },
+   {
+    "actual": 355000,
+    "predicted": 412666,
+    "residual": -57666
+   },
+   {
+    "actual": 209000,
+    "predicted": 191391,
+    "residual": 17609
+   },
+   {
+    "actual": 325000,
+    "predicted": 361241,
+    "residual": -36241
+   },
+   {
+    "actual": 585000,
+    "predicted": 588960,
+    "residual": -3960
+   },
+   {
+    "actual": 247300,
+    "predicted": 368732,
+    "residual": -121432
+   },
+   {
+    "actual": 949000,
+    "predicted": 860051,
+    "residual": 88949
+   },
+   {
+    "actual": 635500,
+    "predicted": 632631,
+    "residual": 2869
+   },
+   {
+    "actual": 260000,
+    "predicted": 318278,
+    "residual": -58278
+   },
+   {
+    "actual": 312000,
+    "predicted": 366958,
+    "residual": -54958
+   },
+   {
+    "actual": 272000,
+    "predicted": 257622,
+    "residual": 14378
+   },
+   {
+    "actual": 330000,
+    "predicted": 389781,
+    "residual": -59781
+   },
+   {
+    "actual": 299000,
+    "predicted": 306878,
+    "residual": -7878
+   },
+   {
+    "actual": 309000,
+    "predicted": 249149,
+    "residual": 59851
+   },
+   {
+    "actual": 500000,
+    "predicted": 492779,
+    "residual": 7221
+   },
+   {
+    "actual": 782000,
+    "predicted": 841268,
+    "residual": -59268
+   },
+   {
+    "actual": 289950,
+    "predicted": 291201,
+    "residual": -1251
+   },
+   {
+    "actual": 485000,
+    "predicted": 575432,
+    "residual": -90432
+   },
+   {
+    "actual": 357500,
+    "predicted": 308073,
+    "residual": 49427
+   },
+   {
+    "actual": 510000,
+    "predicted": 408111,
+    "residual": 101889
+   },
+   {
+    "actual": 670000,
+    "predicted": 584880,
+    "residual": 85120
+   },
+   {
+    "actual": 712000,
+    "predicted": 628122,
+    "residual": 83878
+   },
+   {
+    "actual": 372400,
+    "predicted": 426166,
+    "residual": -53766
+   },
+   {
+    "actual": 570000,
+    "predicted": 579597,
+    "residual": -9597
+   },
+   {
+    "actual": 276000,
+    "predicted": 264989,
+    "residual": 11011
+   },
+   {
+    "actual": 340000,
+    "predicted": 319273,
+    "residual": 20727
+   },
+   {
+    "actual": 240000,
+    "predicted": 274541,
+    "residual": -34541
+   },
+   {
+    "actual": 1250000,
+    "predicted": 1340045,
+    "residual": -90045
+   },
+   {
+    "actual": 624000,
+    "predicted": 653498,
+    "residual": -29498
+   },
+   {
+    "actual": 1298890,
+    "predicted": 1149984,
+    "residual": 148906
+   },
+   {
+    "actual": 494900,
+    "predicted": 422253,
+    "residual": 72647
+   },
+   {
+    "actual": 295000,
+    "predicted": 259300,
+    "residual": 35700
+   },
+   {
+    "actual": 420000,
+    "predicted": 455171,
+    "residual": -35171
+   },
+   {
+    "actual": 240000,
+    "predicted": 275377,
+    "residual": -35377
+   },
+   {
+    "actual": 311000,
+    "predicted": 305252,
+    "residual": 5748
+   },
+   {
+    "actual": 852000,
+    "predicted": 662242,
+    "residual": 189758
+   },
+   {
+    "actual": 790000,
+    "predicted": 810894,
+    "residual": -20894
+   },
+   {
+    "actual": 494000,
+    "predicted": 516400,
+    "residual": -22400
+   },
+   {
+    "actual": 500000,
+    "predicted": 476844,
+    "residual": 23156
+   },
+   {
+    "actual": 350000,
+    "predicted": 352573,
+    "residual": -2573
+   },
+   {
+    "actual": 210000,
+    "predicted": 314437,
+    "residual": -104437
+   },
+   {
+    "actual": 925000,
+    "predicted": 959834,
+    "residual": -34834
+   },
+   {
+    "actual": 350000,
+    "predicted": 395686,
+    "residual": -45686
+   },
+   {
+    "actual": 345000,
+    "predicted": 335979,
+    "residual": 9021
+   },
+   {
+    "actual": 542500,
+    "predicted": 604203,
+    "residual": -61703
+   },
+   {
+    "actual": 915000,
+    "predicted": 969117,
+    "residual": -54117
+   },
+   {
+    "actual": 265000,
+    "predicted": 247814,
+    "residual": 17186
+   },
+   {
+    "actual": 610000,
+    "predicted": 584113,
+    "residual": 25887
+   },
+   {
+    "actual": 705000,
+    "predicted": 761040,
+    "residual": -56040
+   },
+   {
+    "actual": 286950,
+    "predicted": 282768,
+    "residual": 4182
+   },
+   {
+    "actual": 336000,
+    "predicted": 401416,
+    "residual": -65416
+   },
+   {
+    "actual": 325000,
+    "predicted": 260076,
+    "residual": 64924
+   },
+   {
+    "actual": 415000,
+    "predicted": 374800,
+    "residual": 40200
+   },
+   {
+    "actual": 565000,
+    "predicted": 528262,
+    "residual": 36738
+   },
+   {
+    "actual": 473000,
+    "predicted": 457423,
+    "residual": 15577
+   },
+   {
+    "actual": 575000,
+    "predicted": 576649,
+    "residual": -1649
+   },
+   {
+    "actual": 580000,
+    "predicted": 625106,
+    "residual": -45106
+   },
+   {
+    "actual": 392500,
+    "predicted": 374530,
+    "residual": 17970
+   },
+   {
+    "actual": 505000,
+    "predicted": 477123,
+    "residual": 27877
+   },
+   {
+    "actual": 250000,
+    "predicted": 234434,
+    "residual": 15566
+   },
+   {
+    "actual": 879950,
+    "predicted": 817438,
+    "residual": 62512
+   },
+   {
+    "actual": 740000,
+    "predicted": 777714,
+    "residual": -37714
+   },
+   {
+    "actual": 305000,
+    "predicted": 364896,
+    "residual": -59896
+   },
+   {
+    "actual": 565000,
+    "predicted": 535847,
+    "residual": 29153
+   },
+   {
+    "actual": 414950,
+    "predicted": 423159,
+    "residual": -8209
+   },
+   {
+    "actual": 424000,
+    "predicted": 541094,
+    "residual": -117094
+   },
+   {
+    "actual": 315000,
+    "predicted": 332894,
+    "residual": -17894
+   },
+   {
+    "actual": 445000,
+    "predicted": 478510,
+    "residual": -33510
+   },
+   {
+    "actual": 620000,
+    "predicted": 604293,
+    "residual": 15707
+   },
+   {
+    "actual": 387000,
+    "predicted": 333800,
+    "residual": 53200
+   },
+   {
+    "actual": 274000,
+    "predicted": 271239,
+    "residual": 2761
+   },
+   {
+    "actual": 1030000,
+    "predicted": 987839,
+    "residual": 42161
+   },
+   {
+    "actual": 463000,
+    "predicted": 441978,
+    "residual": 21022
+   },
+   {
+    "actual": 390000,
+    "predicted": 424234,
+    "residual": -34234
+   },
+   {
+    "actual": 505000,
+    "predicted": 545009,
+    "residual": -40009
+   },
+   {
+    "actual": 225000,
+    "predicted": 239609,
+    "residual": -14609
+   },
+   {
+    "actual": 598500,
+    "predicted": 647598,
+    "residual": -49098
+   },
+   {
+    "actual": 745000,
+    "predicted": 588877,
+    "residual": 156123
+   },
+   {
+    "actual": 425000,
+    "predicted": 411284,
+    "residual": 13716
+   },
+   {
+    "actual": 305000,
+    "predicted": 286726,
+    "residual": 18274
+   },
+   {
+    "actual": 610000,
+    "predicted": 563133,
+    "residual": 46867
+   },
+   {
+    "actual": 768000,
+    "predicted": 704802,
+    "residual": 63198
+   },
+   {
+    "actual": 203000,
+    "predicted": 233958,
+    "residual": -30958
+   },
+   {
+    "actual": 450000,
+    "predicted": 418344,
+    "residual": 31656
+   },
+   {
+    "actual": 883000,
+    "predicted": 1074232,
+    "residual": -191232
+   },
+   {
+    "actual": 289950,
+    "predicted": 292339,
+    "residual": -2389
+   },
+   {
+    "actual": 601000,
+    "predicted": 573923,
+    "residual": 27077
+   },
+   {
+    "actual": 257000,
+    "predicted": 301599,
+    "residual": -44599
+   },
+   {
+    "actual": 197500,
+    "predicted": 217756,
+    "residual": -20256
+   },
+   {
+    "actual": 545000,
+    "predicted": 572855,
+    "residual": -27855
+   },
+   {
+    "actual": 665000,
+    "predicted": 705308,
+    "residual": -40308
+   },
+   {
+    "actual": 279000,
+    "predicted": 282081,
+    "residual": -3081
+   },
+   {
+    "actual": 725000,
+    "predicted": 671975,
+    "residual": 53025
+   },
+   {
+    "actual": 778100,
+    "predicted": 525557,
+    "residual": 252543
+   },
+   {
+    "actual": 1150000,
+    "predicted": 1263408,
+    "residual": -113408
+   },
+   {
+    "actual": 475000,
+    "predicted": 426940,
+    "residual": 48060
+   },
+   {
+    "actual": 540000,
+    "predicted": 655088,
+    "residual": -115088
+   },
+   {
+    "actual": 500000,
+    "predicted": 429224,
+    "residual": 70776
+   },
+   {
+    "actual": 730000,
+    "predicted": 690416,
+    "residual": 39584
+   },
+   {
+    "actual": 298000,
+    "predicted": 267535,
+    "residual": 30465
+   },
+   {
+    "actual": 630000,
+    "predicted": 611924,
+    "residual": 18076
+   },
+   {
+    "actual": 735000,
+    "predicted": 794626,
+    "residual": -59626
+   },
+   {
+    "actual": 282000,
+    "predicted": 228795,
+    "residual": 53205
+   },
+   {
+    "actual": 364500,
+    "predicted": 460180,
+    "residual": -95680
+   },
+   {
+    "actual": 428900,
+    "predicted": 399787,
+    "residual": 29113
+   },
+   {
+    "actual": 210000,
+    "predicted": 212613,
+    "residual": -2613
+   },
+   {
+    "actual": 229000,
+    "predicted": 194534,
+    "residual": 34466
+   },
+   {
+    "actual": 599000,
+    "predicted": 541383,
+    "residual": 57617
+   },
+   {
+    "actual": 445000,
+    "predicted": 447949,
+    "residual": -2949
+   },
+   {
+    "actual": 310000,
+    "predicted": 331225,
+    "residual": -21225
+   },
+   {
+    "actual": 765000,
+    "predicted": 764408,
+    "residual": 592
+   },
+   {
+    "actual": 251000,
+    "predicted": 271758,
+    "residual": -20758
+   },
+   {
+    "actual": 365000,
+    "predicted": 353567,
+    "residual": 11433
+   },
+   {
+    "actual": 290000,
+    "predicted": 285657,
+    "residual": 4343
+   },
+   {
+    "actual": 357000,
+    "predicted": 355466,
+    "residual": 1534
+   },
+   {
+    "actual": 350000,
+    "predicted": 435988,
+    "residual": -85988
+   },
+   {
+    "actual": 330000,
+    "predicted": 389759,
+    "residual": -59759
+   },
+   {
+    "actual": 232000,
+    "predicted": 217062,
+    "residual": 14938
+   },
+   {
+    "actual": 637000,
+    "predicted": 619222,
+    "residual": 17778
+   },
+   {
+    "actual": 790000,
+    "predicted": 780332,
+    "residual": 9668
+   },
+   {
+    "actual": 248000,
+    "predicted": 235384,
+    "residual": 12616
+   },
+   {
+    "actual": 270000,
+    "predicted": 288357,
+    "residual": -18357
+   },
+   {
+    "actual": 287000,
+    "predicted": 273505,
+    "residual": 13495
+   },
+   {
+    "actual": 917000,
+    "predicted": 913307,
+    "residual": 3693
+   },
+   {
+    "actual": 790000,
+    "predicted": 761348,
+    "residual": 28652
+   },
+   {
+    "actual": 195000,
+    "predicted": 188248,
+    "residual": 6752
+   },
+   {
+    "actual": 1312000,
+    "predicted": 1525398,
+    "residual": -213398
+   },
+   {
+    "actual": 411715,
+    "predicted": 450676,
+    "residual": -38961
+   },
+   {
+    "actual": 632500,
+    "predicted": 612016,
+    "residual": 20484
+   },
+   {
+    "actual": 1275000,
+    "predicted": 754299,
+    "residual": 520701
+   },
+   {
+    "actual": 172500,
+    "predicted": 201470,
+    "residual": -28970
+   },
+   {
+    "actual": 557500,
+    "predicted": 549077,
+    "residual": 8423
+   },
+   {
+    "actual": 265000,
+    "predicted": 252608,
+    "residual": 12392
+   },
+   {
+    "actual": 429800,
+    "predicted": 324359,
+    "residual": 105441
+   },
+   {
+    "actual": 525126,
+    "predicted": 563678,
+    "residual": -38552
+   },
+   {
+    "actual": 500000,
+    "predicted": 697085,
+    "residual": -197085
+   },
+   {
+    "actual": 530000,
+    "predicted": 571464,
+    "residual": -41464
+   },
+   {
+    "actual": 476000,
+    "predicted": 448812,
+    "residual": 27188
+   },
+   {
+    "actual": 333500,
+    "predicted": 325206,
+    "residual": 8294
+   },
+   {
+    "actual": 304000,
+    "predicted": 297819,
+    "residual": 6181
+   },
+   {
+    "actual": 320000,
+    "predicted": 290354,
+    "residual": 29646
+   },
+   {
+    "actual": 465000,
+    "predicted": 558361,
+    "residual": -93361
+   },
+   {
+    "actual": 600000,
+    "predicted": 518787,
+    "residual": 81213
+   },
+   {
+    "actual": 255000,
+    "predicted": 246491,
+    "residual": 8509
+   },
+   {
+    "actual": 600000,
+    "predicted": 455180,
+    "residual": 144820
+   },
+   {
+    "actual": 1015000,
+    "predicted": 1124581,
+    "residual": -109581
+   },
+   {
+    "actual": 342000,
+    "predicted": 388503,
+    "residual": -46503
+   },
+   {
+    "actual": 383150,
+    "predicted": 320451,
+    "residual": 62699
+   },
+   {
+    "actual": 378510,
+    "predicted": 327143,
+    "residual": 51367
+   },
+   {
+    "actual": 499000,
+    "predicted": 512413,
+    "residual": -13413
+   },
+   {
+    "actual": 430000,
+    "predicted": 382963,
+    "residual": 47037
+   },
+   {
+    "actual": 650000,
+    "predicted": 549819,
+    "residual": 100181
+   },
+   {
+    "actual": 287500,
+    "predicted": 284112,
+    "residual": 3388
+   },
+   {
+    "actual": 350000,
+    "predicted": 354572,
+    "residual": -4572
+   },
+   {
+    "actual": 725000,
+    "predicted": 646653,
+    "residual": 78347
+   },
+   {
+    "actual": 1010000,
+    "predicted": 851124,
+    "residual": 158876
+   },
+   {
+    "actual": 349000,
+    "predicted": 293331,
+    "residual": 55669
+   },
+   {
+    "actual": 583000,
+    "predicted": 649250,
+    "residual": -66250
+   },
+   {
+    "actual": 219500,
+    "predicted": 179526,
+    "residual": 39974
+   },
+   {
+    "actual": 299000,
+    "predicted": 309067,
+    "residual": -10067
+   },
+   {
+    "actual": 260000,
+    "predicted": 261979,
+    "residual": -1979
+   },
+   {
+    "actual": 225000,
+    "predicted": 286466,
+    "residual": -61466
+   },
+   {
+    "actual": 370000,
+    "predicted": 365907,
+    "residual": 4093
+   },
+   {
+    "actual": 229950,
+    "predicted": 198541,
+    "residual": 31409
+   },
+   {
+    "actual": 256900,
+    "predicted": 265741,
+    "residual": -8841
+   },
+   {
+    "actual": 370000,
+    "predicted": 315496,
+    "residual": 54504
+   },
+   {
+    "actual": 475000,
+    "predicted": 454521,
+    "residual": 20479
+   },
+   {
+    "actual": 571000,
+    "predicted": 581467,
+    "residual": -10467
+   },
+   {
+    "actual": 820000,
+    "predicted": 672861,
+    "residual": 147139
+   },
+   {
+    "actual": 242150,
+    "predicted": 242510,
+    "residual": -360
+   },
+   {
+    "actual": 846000,
+    "predicted": 933384,
+    "residual": -87384
+   },
+   {
+    "actual": 502000,
+    "predicted": 468227,
+    "residual": 33773
+   },
+   {
+    "actual": 338500,
+    "predicted": 364435,
+    "residual": -25935
+   },
+   {
+    "actual": 430000,
+    "predicted": 396221,
+    "residual": 33779
+   },
+   {
+    "actual": 335000,
+    "predicted": 269264,
+    "residual": 65736
+   },
+   {
+    "actual": 400000,
+    "predicted": 478062,
+    "residual": -78062
+   },
+   {
+    "actual": 1240420,
+    "predicted": 1500137,
+    "residual": -259717
+   },
+   {
+    "actual": 458500,
+    "predicted": 443011,
+    "residual": 15489
+   },
+   {
+    "actual": 690000,
+    "predicted": 724307,
+    "residual": -34307
+   },
+   {
+    "actual": 312500,
+    "predicted": 338060,
+    "residual": -25560
+   },
+   {
+    "actual": 775000,
+    "predicted": 789927,
+    "residual": -14927
+   },
+   {
+    "actual": 477000,
+    "predicted": 455518,
+    "residual": 21482
+   },
+   {
+    "actual": 367000,
+    "predicted": 325511,
+    "residual": 41489
+   },
+   {
+    "actual": 275000,
+    "predicted": 296445,
+    "residual": -21445
+   },
+   {
+    "actual": 369500,
+    "predicted": 338096,
+    "residual": 31404
+   },
+   {
+    "actual": 625000,
+    "predicted": 536122,
+    "residual": 88878
+   },
+   {
+    "actual": 520000,
+    "predicted": 500306,
+    "residual": 19694
+   },
+   {
+    "actual": 1037000,
+    "predicted": 1146001,
+    "residual": -109001
+   },
+   {
+    "actual": 868000,
+    "predicted": 857111,
+    "residual": 10889
+   },
+   {
+    "actual": 358000,
+    "predicted": 304126,
+    "residual": 53874
+   },
+   {
+    "actual": 283748,
+    "predicted": 266630,
+    "residual": 17118
+   },
+   {
+    "actual": 357500,
+    "predicted": 377695,
+    "residual": -20195
+   },
+   {
+    "actual": 400000,
+    "predicted": 392427,
+    "residual": 7573
+   },
+   {
+    "actual": 200000,
+    "predicted": 233915,
+    "residual": -33915
+   },
+   {
+    "actual": 362000,
+    "predicted": 479181,
+    "residual": -117181
+   },
+   {
+    "actual": 1020000,
+    "predicted": 946276,
+    "residual": 73724
+   },
+   {
+    "actual": 558000,
+    "predicted": 455587,
+    "residual": 102413
+   },
+   {
+    "actual": 1220000,
+    "predicted": 1120822,
+    "residual": 99178
+   },
+   {
+    "actual": 720000,
+    "predicted": 679656,
+    "residual": 40344
+   },
+   {
+    "actual": 450000,
+    "predicted": 348222,
+    "residual": 101778
+   },
+   {
+    "actual": 426000,
+    "predicted": 360421,
+    "residual": 65579
+   },
+   {
+    "actual": 700000,
+    "predicted": 680361,
+    "residual": 19639
+   },
+   {
+    "actual": 334950,
+    "predicted": 325458,
+    "residual": 9492
+   },
+   {
+    "actual": 555000,
+    "predicted": 473591,
+    "residual": 81409
+   },
+   {
+    "actual": 502000,
+    "predicted": 455683,
+    "residual": 46317
+   },
+   {
+    "actual": 245000,
+    "predicted": 305154,
+    "residual": -60154
+   },
+   {
+    "actual": 770000,
+    "predicted": 922937,
+    "residual": -152937
+   },
+   {
+    "actual": 315000,
+    "predicted": 245341,
+    "residual": 69659
+   },
+   {
+    "actual": 199950,
+    "predicted": 261694,
+    "residual": -61744
+   },
+   {
+    "actual": 234000,
+    "predicted": 233561,
+    "residual": 439
+   },
+   {
+    "actual": 490000,
+    "predicted": 518828,
+    "residual": -28828
+   },
+   {
+    "actual": 603500,
+    "predicted": 433217,
+    "residual": 170283
+   },
+   {
+    "actual": 368000,
+    "predicted": 388154,
+    "residual": -20154
+   },
+   {
+    "actual": 297975,
+    "predicted": 323854,
+    "residual": -25879
+   },
+   {
+    "actual": 595000,
+    "predicted": 673772,
+    "residual": -78772
+   },
+   {
+    "actual": 467000,
+    "predicted": 471025,
+    "residual": -4025
+   },
+   {
+    "actual": 410000,
+    "predicted": 382475,
+    "residual": 27525
+   },
+   {
+    "actual": 1100000,
+    "predicted": 654009,
+    "residual": 445991
+   },
+   {
+    "actual": 563950,
+    "predicted": 555477,
+    "residual": 8473
+   },
+   {
+    "actual": 1146800,
+    "predicted": 1144498,
+    "residual": 2302
+   },
+   {
+    "actual": 279900,
+    "predicted": 247511,
+    "residual": 32389
+   },
+   {
+    "actual": 815000,
+    "predicted": 689758,
+    "residual": 125242
+   },
+   {
+    "actual": 415000,
+    "predicted": 375871,
+    "residual": 39129
+   },
+   {
+    "actual": 407000,
+    "predicted": 388536,
+    "residual": 18464
+   },
+   {
+    "actual": 205000,
+    "predicted": 207945,
+    "residual": -2945
+   },
+   {
+    "actual": 575000,
+    "predicted": 634152,
+    "residual": -59152
+   },
+   {
+    "actual": 507500,
+    "predicted": 469033,
+    "residual": 38467
+   },
+   {
+    "actual": 219950,
+    "predicted": 231361,
+    "residual": -11411
+   },
+   {
+    "actual": 234000,
+    "predicted": 291232,
+    "residual": -57232
+   },
+   {
+    "actual": 349950,
+    "predicted": 362245,
+    "residual": -12295
+   },
+   {
+    "actual": 1075000,
+    "predicted": 755104,
+    "residual": 319896
+   },
+   {
+    "actual": 295000,
+    "predicted": 288820,
+    "residual": 6180
+   },
+   {
+    "actual": 216000,
+    "predicted": 220690,
+    "residual": -4690
+   },
+   {
+    "actual": 437000,
+    "predicted": 405581,
+    "residual": 31419
+   },
+   {
+    "actual": 464000,
+    "predicted": 490732,
+    "residual": -26732
+   },
+   {
+    "actual": 452000,
+    "predicted": 502567,
+    "residual": -50567
+   },
+   {
+    "actual": 335000,
+    "predicted": 304156,
+    "residual": 30844
+   },
+   {
+    "actual": 233703,
+    "predicted": 249529,
+    "residual": -15826
+   },
+   {
+    "actual": 235000,
+    "predicted": 310377,
+    "residual": -75377
+   },
+   {
+    "actual": 500000,
+    "predicted": 544859,
+    "residual": -44859
+   },
+   {
+    "actual": 175000,
+    "predicted": 241628,
+    "residual": -66628
+   },
+   {
+    "actual": 615000,
+    "predicted": 520286,
+    "residual": 94714
+   },
+   {
+    "actual": 585000,
+    "predicted": 506732,
+    "residual": 78268
+   },
+   {
+    "actual": 686000,
+    "predicted": 726848,
+    "residual": -40848
+   },
+   {
+    "actual": 367500,
+    "predicted": 395233,
+    "residual": -27733
+   },
+   {
+    "actual": 560000,
+    "predicted": 574825,
+    "residual": -14825
+   },
+   {
+    "actual": 752888,
+    "predicted": 732829,
+    "residual": 20059
+   },
+   {
+    "actual": 403000,
+    "predicted": 487050,
+    "residual": -84050
+   },
+   {
+    "actual": 690000,
+    "predicted": 607916,
+    "residual": 82084
+   },
+   {
+    "actual": 785000,
+    "predicted": 735663,
+    "residual": 49337
+   },
+   {
+    "actual": 585000,
+    "predicted": 513506,
+    "residual": 71494
+   },
+   {
+    "actual": 310000,
+    "predicted": 320753,
+    "residual": -10753
+   },
+   {
+    "actual": 500000,
+    "predicted": 531718,
+    "residual": -31718
+   },
+   {
+    "actual": 350000,
+    "predicted": 458309,
+    "residual": -108309
+   },
+   {
+    "actual": 985000,
+    "predicted": 864163,
+    "residual": 120837
+   },
+   {
+    "actual": 343000,
+    "predicted": 349580,
+    "residual": -6580
+   },
+   {
+    "actual": 350000,
+    "predicted": 356771,
+    "residual": -6771
+   },
+   {
+    "actual": 396000,
+    "predicted": 352170,
+    "residual": 43830
+   },
+   {
+    "actual": 570000,
+    "predicted": 541219,
+    "residual": 28781
+   },
+   {
+    "actual": 950000,
+    "predicted": 846650,
+    "residual": 103350
+   },
+   {
+    "actual": 250000,
+    "predicted": 259493,
+    "residual": -9493
+   },
+   {
+    "actual": 367500,
+    "predicted": 394014,
+    "residual": -26514
+   },
+   {
+    "actual": 365000,
+    "predicted": 312509,
+    "residual": 52491
+   },
+   {
+    "actual": 1270000,
+    "predicted": 1059247,
+    "residual": 210753
+   },
+   {
+    "actual": 135000,
+    "predicted": 201886,
+    "residual": -66886
+   },
+   {
+    "actual": 625000,
+    "predicted": 598073,
+    "residual": 26927
+   },
+   {
+    "actual": 220000,
+    "predicted": 281271,
+    "residual": -61271
+   },
+   {
+    "actual": 255000,
+    "predicted": 228563,
+    "residual": 26437
+   },
+   {
+    "actual": 219900,
+    "predicted": 187735,
+    "residual": 32165
+   },
+   {
+    "actual": 700000,
+    "predicted": 575067,
+    "residual": 124933
+   },
+   {
+    "actual": 350000,
+    "predicted": 360974,
+    "residual": -10974
+   },
+   {
+    "actual": 232000,
+    "predicted": 227862,
+    "residual": 4138
+   },
+   {
+    "actual": 653500,
+    "predicted": 704865,
+    "residual": -51365
+   },
+   {
+    "actual": 485000,
+    "predicted": 599809,
+    "residual": -114809
+   },
+   {
+    "actual": 443500,
+    "predicted": 545776,
+    "residual": -102276
+   },
+   {
+    "actual": 645000,
+    "predicted": 507375,
+    "residual": 137625
+   },
+   {
+    "actual": 300000,
+    "predicted": 328603,
+    "residual": -28603
+   },
+   {
+    "actual": 1065000,
+    "predicted": 971913,
+    "residual": 93087
+   },
+   {
+    "actual": 355000,
+    "predicted": 338513,
+    "residual": 16487
+   },
+   {
+    "actual": 294500,
+    "predicted": 305837,
+    "residual": -11337
+   },
+   {
+    "actual": 385000,
+    "predicted": 480986,
+    "residual": -95986
+   },
+   {
+    "actual": 450000,
+    "predicted": 390356,
+    "residual": 59644
+   },
+   {
+    "actual": 407000,
+    "predicted": 365543,
+    "residual": 41457
+   },
+   {
+    "actual": 735000,
+    "predicted": 786656,
+    "residual": -51656
+   },
+   {
+    "actual": 442500,
+    "predicted": 447185,
+    "residual": -4685
+   },
+   {
+    "actual": 640000,
+    "predicted": 688985,
+    "residual": -48985
+   },
+   {
+    "actual": 137000,
+    "predicted": 219045,
+    "residual": -82045
+   },
+   {
+    "actual": 237500,
+    "predicted": 257652,
+    "residual": -20152
+   },
+   {
+    "actual": 699000,
+    "predicted": 591045,
+    "residual": 107955
+   },
+   {
+    "actual": 900000,
+    "predicted": 608805,
+    "residual": 291195
+   },
+   {
+    "actual": 1648000,
+    "predicted": 1547865,
+    "residual": 100135
+   },
+   {
+    "actual": 490000,
+    "predicted": 640225,
+    "residual": -150225
+   },
+   {
+    "actual": 330490,
+    "predicted": 288875,
+    "residual": 41615
+   },
+   {
+    "actual": 877500,
+    "predicted": 801129,
+    "residual": 76371
+   },
+   {
+    "actual": 715000,
+    "predicted": 660476,
+    "residual": 54524
+   },
+   {
+    "actual": 907500,
+    "predicted": 765407,
+    "residual": 142093
+   },
+   {
+    "actual": 506000,
+    "predicted": 441643,
+    "residual": 64357
+   },
+   {
+    "actual": 259500,
+    "predicted": 237696,
+    "residual": 21804
+   },
+   {
+    "actual": 118000,
+    "predicted": 186612,
+    "residual": -68612
+   },
+   {
+    "actual": 529950,
+    "predicted": 594446,
+    "residual": -64496
+   },
+   {
+    "actual": 585000,
+    "predicted": 590747,
+    "residual": -5747
+   },
+   {
+    "actual": 573300,
+    "predicted": 444653,
+    "residual": 128647
+   },
+   {
+    "actual": 725000,
+    "predicted": 699797,
+    "residual": 25203
+   },
+   {
+    "actual": 259950,
+    "predicted": 261830,
+    "residual": -1880
+   },
+   {
+    "actual": 345000,
+    "predicted": 330836,
+    "residual": 14164
+   },
+   {
+    "actual": 880000,
+    "predicted": 866420,
+    "residual": 13580
+   },
+   {
+    "actual": 225000,
+    "predicted": 241225,
+    "residual": -16225
+   },
+   {
+    "actual": 282950,
+    "predicted": 204712,
+    "residual": 78238
+   },
+   {
+    "actual": 239000,
+    "predicted": 215707,
+    "residual": 23293
+   },
+   {
+    "actual": 485000,
+    "predicted": 451994,
+    "residual": 33006
+   },
+   {
+    "actual": 318200,
+    "predicted": 322326,
+    "residual": -4126
+   },
+   {
+    "actual": 345500,
+    "predicted": 322499,
+    "residual": 23001
+   },
+   {
+    "actual": 610000,
+    "predicted": 571467,
+    "residual": 38533
+   },
+   {
+    "actual": 356000,
+    "predicted": 336285,
+    "residual": 19715
+   },
+   {
+    "actual": 335000,
+    "predicted": 340949,
+    "residual": -5949
+   },
+   {
+    "actual": 215000,
+    "predicted": 235158,
+    "residual": -20158
+   },
+   {
+    "actual": 699000,
+    "predicted": 606328,
+    "residual": 92672
+   },
+   {
+    "actual": 475000,
+    "predicted": 296459,
+    "residual": 178541
+   },
+   {
+    "actual": 990400,
+    "predicted": 894522,
+    "residual": 95878
+   },
+   {
+    "actual": 250000,
+    "predicted": 211355,
+    "residual": 38645
+   },
+   {
+    "actual": 525000,
+    "predicted": 410496,
+    "residual": 114504
+   },
+   {
+    "actual": 295000,
+    "predicted": 241406,
+    "residual": 53594
+   },
+   {
+    "actual": 275000,
+    "predicted": 325970,
+    "residual": -50970
+   },
+   {
+    "actual": 450000,
+    "predicted": 473012,
+    "residual": -23012
+   },
+   {
+    "actual": 760000,
+    "predicted": 693316,
+    "residual": 66684
+   },
+   {
+    "actual": 1300000,
+    "predicted": 1108803,
+    "residual": 191197
+   },
+   {
+    "actual": 384000,
+    "predicted": 426175,
+    "residual": -42175
+   },
+   {
+    "actual": 654000,
+    "predicted": 576598,
+    "residual": 77402
+   },
+   {
+    "actual": 695000,
+    "predicted": 736747,
+    "residual": -41747
+   },
+   {
+    "actual": 265000,
+    "predicted": 212064,
+    "residual": 52936
+   },
+   {
+    "actual": 676000,
+    "predicted": 585086,
+    "residual": 90914
+   },
+   {
+    "actual": 495000,
+    "predicted": 479763,
+    "residual": 15237
+   },
+   {
+    "actual": 1200000,
+    "predicted": 1058806,
+    "residual": 141194
+   },
+   {
+    "actual": 500000,
+    "predicted": 560956,
+    "residual": -60956
+   },
+   {
+    "actual": 405000,
+    "predicted": 444648,
+    "residual": -39648
+   },
+   {
+    "actual": 230000,
+    "predicted": 201242,
+    "residual": 28758
+   },
+   {
+    "actual": 368000,
+    "predicted": 391628,
+    "residual": -23628
+   },
+   {
+    "actual": 540000,
+    "predicted": 599496,
+    "residual": -59496
+   },
+   {
+    "actual": 206000,
+    "predicted": 207904,
+    "residual": -1904
+   },
+   {
+    "actual": 404000,
+    "predicted": 463630,
+    "residual": -59630
+   },
+   {
+    "actual": 807000,
+    "predicted": 673816,
+    "residual": 133184
+   },
+   {
+    "actual": 292000,
+    "predicted": 312795,
+    "residual": -20795
+   },
+   {
+    "actual": 450000,
+    "predicted": 426309,
+    "residual": 23691
+   },
+   {
+    "actual": 536500,
+    "predicted": 474193,
+    "residual": 62307
+   },
+   {
+    "actual": 580000,
+    "predicted": 848356,
+    "residual": -268356
+   },
+   {
+    "actual": 457000,
+    "predicted": 423310,
+    "residual": 33690
+   },
+   {
+    "actual": 565000,
+    "predicted": 557732,
+    "residual": 7268
+   },
+   {
+    "actual": 1174660,
+    "predicted": 1006063,
+    "residual": 168597
+   },
+   {
+    "actual": 422000,
+    "predicted": 453521,
+    "residual": -31521
+   },
+   {
+    "actual": 254000,
+    "predicted": 242205,
+    "residual": 11795
+   },
+   {
+    "actual": 165000,
+    "predicted": 219306,
+    "residual": -54306
+   },
+   {
+    "actual": 450000,
+    "predicted": 443350,
+    "residual": 6650
+   },
+   {
+    "actual": 998000,
+    "predicted": 900812,
+    "residual": 97188
+   },
+   {
+    "actual": 529000,
+    "predicted": 493156,
+    "residual": 35844
+   },
+   {
+    "actual": 810000,
+    "predicted": 839418,
+    "residual": -29418
+   },
+   {
+    "actual": 650000,
+    "predicted": 738903,
+    "residual": -88903
+   },
+   {
+    "actual": 392000,
+    "predicted": 423123,
+    "residual": -31123
+   },
+   {
+    "actual": 307000,
+    "predicted": 291925,
+    "residual": 15075
+   },
+   {
+    "actual": 323000,
+    "predicted": 348844,
+    "residual": -25844
+   },
+   {
+    "actual": 515000,
+    "predicted": 319440,
+    "residual": 195560
+   },
+   {
+    "actual": 590000,
+    "predicted": 605250,
+    "residual": -15250
+   },
+   {
+    "actual": 1145000,
+    "predicted": 939070,
+    "residual": 205930
+   },
+   {
+    "actual": 320000,
+    "predicted": 324244,
+    "residual": -4244
+   },
+   {
+    "actual": 457500,
+    "predicted": 403126,
+    "residual": 54374
+   },
+   {
+    "actual": 436000,
+    "predicted": 510258,
+    "residual": -74258
+   },
+   {
+    "actual": 1300000,
+    "predicted": 1242676,
+    "residual": 57324
+   },
+   {
+    "actual": 350000,
+    "predicted": 324074,
+    "residual": 25926
+   },
+   {
+    "actual": 1378600,
+    "predicted": 1316785,
+    "residual": 61815
+   },
+   {
+    "actual": 214000,
+    "predicted": 193768,
+    "residual": 20232
+   },
+   {
+    "actual": 390000,
+    "predicted": 462743,
+    "residual": -72743
+   },
+   {
+    "actual": 198000,
+    "predicted": 256360,
+    "residual": -58360
+   },
+   {
+    "actual": 307000,
+    "predicted": 313807,
+    "residual": -6807
+   },
+   {
+    "actual": 577500,
+    "predicted": 551288,
+    "residual": 26212
+   },
+   {
+    "actual": 390000,
+    "predicted": 384053,
+    "residual": 5947
+   },
+   {
+    "actual": 553500,
+    "predicted": 435934,
+    "residual": 117566
+   },
+   {
+    "actual": 310000,
+    "predicted": 314564,
+    "residual": -4564
+   },
+   {
+    "actual": 1150000,
+    "predicted": 1043883,
+    "residual": 106117
+   },
+   {
+    "actual": 461000,
+    "predicted": 456764,
+    "residual": 4236
+   },
+   {
+    "actual": 375000,
+    "predicted": 336926,
+    "residual": 38074
+   },
+   {
+    "actual": 995500,
+    "predicted": 1002560,
+    "residual": -7060
+   },
+   {
+    "actual": 225000,
+    "predicted": 356143,
+    "residual": -131143
+   },
+   {
+    "actual": 470000,
+    "predicted": 401049,
+    "residual": 68951
+   },
+   {
+    "actual": 265000,
+    "predicted": 306905,
+    "residual": -41905
+   },
+   {
+    "actual": 651100,
+    "predicted": 638939,
+    "residual": 12161
+   },
+   {
+    "actual": 495000,
+    "predicted": 503426,
+    "residual": -8426
+   },
+   {
+    "actual": 777000,
+    "predicted": 711737,
+    "residual": 65263
+   },
+   {
+    "actual": 314000,
+    "predicted": 371708,
+    "residual": -57708
+   },
+   {
+    "actual": 266750,
+    "predicted": 266327,
+    "residual": 423
+   },
+   {
+    "actual": 834000,
+    "predicted": 994956,
+    "residual": -160956
+   },
+   {
+    "actual": 885000,
+    "predicted": 775806,
+    "residual": 109194
+   },
+   {
+    "actual": 601000,
+    "predicted": 618550,
+    "residual": -17550
+   },
+   {
+    "actual": 230000,
+    "predicted": 280835,
+    "residual": -50835
+   }
+  ],
+  "residual_histogram": [
+   {
+    "from": -224614,
+    "to": -209814,
+    "count": 50
+   },
+   {
+    "from": -209814,
+    "to": -195013,
+    "count": 10
+   },
+   {
+    "from": -195013,
+    "to": -180213,
+    "count": 13
+   },
+   {
+    "from": -180213,
+    "to": -165413,
+    "count": 24
+   },
+   {
+    "from": -165413,
+    "to": -150613,
+    "count": 22
+   },
+   {
+    "from": -150613,
+    "to": -135813,
+    "count": 28
+   },
+   {
+    "from": -135813,
+    "to": -121013,
+    "count": 45
+   },
+   {
+    "from": -121013,
+    "to": -106213,
+    "count": 53
+   },
+   {
+    "from": -106213,
+    "to": -91413,
+    "count": 86
+   },
+   {
+    "from": -91413,
+    "to": -76613,
+    "count": 106
+   },
+   {
+    "from": -76613,
+    "to": -61813,
+    "count": 141
+   },
+   {
+    "from": -61813,
+    "to": -47013,
+    "count": 236
+   },
+   {
+    "from": -47013,
+    "to": -32213,
+    "count": 268
+   },
+   {
+    "from": -32213,
+    "to": -17413,
+    "count": 374
+   },
+   {
+    "from": -17413,
+    "to": -2613,
+    "count": 487
+   },
+   {
+    "from": -2613,
+    "to": 12187,
+    "count": 509
+   },
+   {
+    "from": 12187,
+    "to": 26987,
+    "count": 435
+   },
+   {
+    "from": 26987,
+    "to": 41787,
+    "count": 361
+   },
+   {
+    "from": 41787,
+    "to": 56587,
+    "count": 212
+   },
+   {
+    "from": 56587,
+    "to": 71387,
+    "count": 169
+   },
+   {
+    "from": 71387,
+    "to": 86187,
+    "count": 122
+   },
+   {
+    "from": 86187,
+    "to": 100987,
+    "count": 87
+   },
+   {
+    "from": 100987,
+    "to": 115787,
+    "count": 73
+   },
+   {
+    "from": 115787,
+    "to": 130587,
+    "count": 48
+   },
+   {
+    "from": 130587,
+    "to": 145387,
+    "count": 36
+   },
+   {
+    "from": 145387,
+    "to": 160187,
+    "count": 31
+   },
+   {
+    "from": 160187,
+    "to": 174987,
+    "count": 24
+   },
+   {
+    "from": 174987,
+    "to": 189787,
+    "count": 22
+   },
+   {
+    "from": 189787,
+    "to": 204587,
+    "count": 20
+   },
+   {
+    "from": 204587,
+    "to": 219388,
+    "count": 13
+   },
+   {
+    "from": 219388,
+    "to": 234188,
+    "count": 16
+   },
+   {
+    "from": 234188,
+    "to": 248988,
+    "count": 11
+   },
+   {
+    "from": 248988,
+    "to": 263788,
+    "count": 11
+   },
+   {
+    "from": 263788,
+    "to": 278588,
+    "count": 9
+   },
+   {
+    "from": 278588,
+    "to": 293388,
+    "count": 7
+   },
+   {
+    "from": 293388,
+    "to": 308188,
+    "count": 46
+   }
+  ],
+  "feature_importance": [
+   {
+    "feature": "lat",
+    "label": "Latitude",
+    "importance": 0.23896124503241328
+   },
+   {
+    "feature": "sqft_living",
+    "label": "Living area",
+    "importance": 0.13967176485572558
+   },
+   {
+    "feature": "grade",
+    "label": "Build grade",
+    "importance": 0.07483100976069994
+   },
+   {
+    "feature": "dist_downtown_km",
+    "label": "Distance to downtown",
+    "importance": 0.056985059775518335
+   },
+   {
+    "feature": "sqft_lot",
+    "label": "Lot size",
+    "importance": 0.03732921663585821
+   },
+   {
+    "feature": "long",
+    "label": "Longitude",
+    "importance": 0.023114029384610425
+   },
+   {
+    "feature": "years_since_update",
+    "label": "Years since update",
+    "importance": 0.014581832669711785
+   },
+   {
+    "feature": "view",
+    "label": "View rating",
+    "importance": 0.011190347960195801
+   },
+   {
+    "feature": "condition",
+    "label": "Condition",
+    "importance": 0.009117451485825318
+   },
+   {
+    "feature": "zipcode",
+    "label": "Zipcode",
+    "importance": 0.007147892902871928
+   },
+   {
+    "feature": "bathrooms",
+    "label": "Bathrooms",
+    "importance": 0.003935688725395797
+   },
+   {
+    "feature": "house_age",
+    "label": "House age",
+    "importance": 0.00340811335371492
+   }
+  ]
+ },
+ "pipeline": {
+  "gather": {
+   "dataset_version": 2,
+   "source": "kaggle:harlfoxem/housesalesprediction",
+   "rows_read": 21613,
+   "rows_accepted": 21603,
+   "rows_rejected": 10,
+   "columns": 21,
+   "sha256": "d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e",
+   "gathered_at": "2026-12-10T12:45:32.112879+00:00"
+  },
+  "clean": {
+   "rows_before": 21603,
+   "rows_after": 21021,
+   "nulls_before": 0,
+   "rows_missing_key_fields": 0,
+   "values_imputed": 0,
+   "nulls_after": 0,
+   "exact_duplicates_removed": 0,
+   "repeat_sales_removed": 177,
+   "outliers_removed": 405,
+   "outliers_bedroom_rule": 2,
+   "outliers_iqr": 403,
+   "price_median": 450000.0
+  },
+  "features": {
+   "engineered": [
+    "house_age",
+    "was_renovated",
+    "years_since_update",
+    "dist_downtown_km",
+    "sqft_per_bedroom"
+   ],
+   "transformations": [
+    "StandardScaler(numeric)",
+    "log1p+StandardScaler(sqft_lot)",
+    "OneHotEncoder(zipcode)",
+    "log(price) target"
+   ],
+   "input_features": 18,
+   "model_features": 87,
+   "zipcodes": 70,
+   "train_rows": 16816,
+   "test_rows": 4205
+  }
+ },
+ "test_rows": 4205,
+ "is_current": true
+}

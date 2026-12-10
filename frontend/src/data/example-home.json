@@ -1,0 +1,147 @@
+{
+ "note": "Model v2 estimate for an illustrative home",
+ "features": {
+  "zipcode": "98033",
+  "lat": 47.6815,
+  "long": -122.195,
+  "bedrooms": 4,
+  "bathrooms": 3.25,
+  "sqft_living": 2860,
+  "sqft_lot": 7200,
+  "floors": 2.0,
+  "waterfront": 0,
+  "view": 0,
+  "condition": 3,
+  "grade": 9,
+  "sqft_basement": 0,
+  "yr_built": 2014,
+  "yr_renovated": 0
+ },
+ "price": 1014972.3284114817,
+ "low": 791356.1448162847,
+ "high": 1234172.0609615457,
+ "drivers": [
+  {
+   "key": "grade",
+   "label": "One build grade higher",
+   "delta": 123403.81320802926
+  },
+  {
+   "key": "sqft",
+   "label": "+250 sqft of living area",
+   "delta": 122630.98899422365
+  },
+  {
+   "key": "view",
+   "label": "A better view (+1)",
+   "delta": 49269.12510435295
+  },
+  {
+   "key": "cond",
+   "label": "Condition one step better",
+   "delta": 13180.703432087903
+  },
+  {
+   "key": "bath",
+   "label": "One more bathroom",
+   "delta": 0.0
+  }
+ ],
+ "model_version": 2,
+ "algorithm": "Gradient boosting",
+ "zip_median_price": 675000.0,
+ "zip_median_ppsf": 321.2290502793296,
+ "area": "Kirkland",
+ "comps": [
+  {
+   "id": 1238900130,
+   "price": 1100000.0,
+   "sold_on": "2015-01-05",
+   "bedrooms": 4,
+   "bathrooms": 3.75,
+   "sqft_living": 2890,
+   "grade": 9,
+   "yr_built": 2013,
+   "zipcode": "98033",
+   "lat": 47.676,
+   "long": -122.197,
+   "distance_km": 0.63,
+   "similarity": 0.775
+  },
+  {
+   "id": 1239400064,
+   "price": 895000.0,
+   "sold_on": "2015-03-04",
+   "bedrooms": 4,
+   "bathrooms": 2.5,
+   "sqft_living": 2850,
+   "grade": 9,
+   "yr_built": 1998,
+   "zipcode": "98033",
+   "lat": 47.6747,
+   "long": -122.191,
+   "distance_km": 0.81,
+   "similarity": 0.636
+  },
+  {
+   "id": 3885806565,
+   "price": 1339000.0,
+   "sold_on": "2015-01-30",
+   "bedrooms": 4,
+   "bathrooms": 3.5,
+   "sqft_living": 2980,
+   "grade": 9,
+   "yr_built": 1998,
+   "zipcode": "98033",
+   "lat": 47.6819,
+   "long": -122.208,
+   "distance_km": 0.97,
+   "similarity": 0.633
+  },
+  {
+   "id": 1245003006,
+   "price": 1149000.0,
+   "sold_on": "2014-11-10",
+   "bedrooms": 4,
+   "bathrooms": 3.75,
+   "sqft_living": 3180,
+   "grade": 9,
+   "yr_built": 2012,
+   "zipcode": "98033",
+   "lat": 47.6853,
+   "long": -122.204,
+   "distance_km": 0.8,
+   "similarity": 0.613
+  },
+  {
+   "id": 3305100210,
+   "price": 825000.0,
+   "sold_on": "2014-10-21",
+   "bedrooms": 5,
+   "bathrooms": 3.0,
+   "sqft_living": 3070,
+   "grade": 9,
+   "yr_built": 2011,
+   "zipcode": "98033",
+   "lat": 47.6852,
+   "long": -122.184,
+   "distance_km": 0.92,
+   "similarity": 0.578
+  },
+  {
+   "id": 6639900242,
+   "price": 750000.0,
+   "sold_on": "2014-10-03",
+   "bedrooms": 4,
+   "bathrooms": 2.5,
+   "sqft_living": 2850,
+   "grade": 9,
+   "yr_built": 2008,
+   "zipcode": "98033",
+   "lat": 47.6915,
+   "long": -122.177,
+   "distance_km": 1.75,
+   "similarity": 0.573
+  }
+ ]
+}

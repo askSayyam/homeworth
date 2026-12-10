@@ -1,0 +1,710 @@
+{
+ "sales": 21021,
+ "median_price": 450000.0,
+ "median_ppsf": 243.75,
+ "zipcodes": 70,
+ "first_sale": "2014-05-02",
+ "last_sale": "2015-05-27",
+ "by_zip": [
+  {
+   "zipcode": "98039",
+   "area": "Medina",
+   "sales": 21,
+   "median_price": 1350000.0,
+   "median_ppsf": 525.4237288135594,
+   "median_sqft": 2680.0,
+   "lat": 47.625804761904774,
+   "long": -122.23242857142857
+  },
+  {
+   "zipcode": "98004",
+   "area": "Bellevue",
+   "sales": 257,
+   "median_price": 990400.0,
+   "median_ppsf": 439.48339483394835,
+   "median_sqft": 2390.0,
+   "lat": 47.61444085603113,
+   "long": -122.20369649805447
+  },
+  {
+   "zipcode": "98040",
+   "area": "Mercer Island",
+   "sales": 253,
+   "median_price": 968000.0,
+   "median_ppsf": 366.19718309859155,
+   "median_sqft": 2790.0,
+   "lat": 47.55999486166008,
+   "long": -122.22569565217391
+  },
+  {
+   "zipcode": "98112",
+   "area": "Seattle \u00b7 Capitol Hill",
+   "sales": 235,
+   "median_price": 840000.0,
+   "median_ppsf": 414.8255813953488,
+   "median_sqft": 2140.0,
+   "lat": 47.629439999999995,
+   "long": -122.29880425531915
+  },
+  {
+   "zipcode": "98005",
+   "area": "Bellevue",
+   "sales": 164,
+   "median_price": 760000.0,
+   "median_ppsf": 315.83936106088004,
+   "median_sqft": 2495.0,
+   "lat": 47.61092256097561,
+   "long": -122.16748780487805
+  },
+  {
+   "zipcode": "98006",
+   "area": "Bellevue",
+   "sales": 470,
+   "median_price": 750000.0,
+   "median_ppsf": 285.203007518797,
+   "median_sqft": 2660.0,
+   "lat": 47.55813382978723,
+   "long": -122.1467744680851
+  },
+  {
+   "zipcode": "98075",
+   "area": "Sammamish",
+   "sales": 352,
+   "median_price": 737444.0,
+   "median_ppsf": 250.0936329588015,
+   "median_sqft": 2980.0,
+   "lat": 47.58750028409091,
+   "long": -122.02160511363635
+  },
+  {
+   "zipcode": "98109",
+   "area": "Seattle \u00b7 Queen Anne",
+   "sales": 106,
+   "median_price": 730500.0,
+   "median_ppsf": 423.50429575631347,
+   "median_sqft": 1820.0,
+   "lat": 47.63569905660378,
+   "long": -122.34999056603773
+  },
+  {
+   "zipcode": "98119",
+   "area": "Seattle \u00b7 Queen Anne",
+   "sales": 176,
+   "median_price": 721500.0,
+   "median_ppsf": 410.00978835978833,
+   "median_sqft": 1770.0,
+   "lat": 47.64043977272727,
+   "long": -122.36703977272728
+  },
+  {
+   "zipcode": "98102",
+   "area": "Seattle \u00b7 Eastlake",
+   "sales": 99,
+   "median_price": 690000.0,
+   "median_ppsf": 404.1533546325879,
+   "median_sqft": 1730.0,
+   "lat": 47.634675757575764,
+   "long": -122.32230303030305
+  },
+  {
+   "zipcode": "98199",
+   "area": "Seattle \u00b7 Magnolia",
+   "sales": 307,
+   "median_price": 680000.0,
+   "median_ppsf": 352.8138528138528,
+   "median_sqft": 1930.0,
+   "lat": 47.64817524429967,
+   "long": -122.39816938110751
+  },
+  {
+   "zipcode": "98033",
+   "area": "Kirkland",
+   "sales": 419,
+   "median_price": 675000.0,
+   "median_ppsf": 321.2290502793296,
+   "median_sqft": 2150.0,
+   "lat": 47.680190214797136,
+   "long": -122.18706921241049
+  },
+  {
+   "zipcode": "98105",
+   "area": "Seattle \u00b7 University District",
+   "sales": 220,
+   "median_price": 670000.0,
+   "median_ppsf": 387.7398264695099,
+   "median_sqft": 1890.0,
+   "lat": 47.66509772727273,
+   "long": -122.29548181818183
+  },
+  {
+   "zipcode": "98077",
+   "area": "Woodinville",
+   "sales": 193,
+   "median_price": 649950.0,
+   "median_ppsf": 241.96793002915453,
+   "median_sqft": 2860.0,
+   "lat": 47.74600310880829,
+   "long": -122.0612383419689
+  },
+  {
+   "zipcode": "98074",
+   "area": "Sammamish",
+   "sales": 429,
+   "median_price": 644500.0,
+   "median_ppsf": 255.81229235880397,
+   "median_sqft": 2520.0,
+   "lat": 47.624000466200464,
+   "long": -122.04432167832167
+  },
+  {
+   "zipcode": "98053",
+   "area": "Redmond",
+   "sales": 396,
+   "median_price": 634900.0,
+   "median_ppsf": 267.1474997700585,
+   "median_sqft": 2445.0,
+   "lat": 47.680067171717184,
+   "long": -122.02305555555557
+  },
+  {
+   "zipcode": "98052",
+   "area": "Redmond",
+   "sales": 570,
+   "median_price": 615000.0,
+   "median_ppsf": 274.67608713256135,
+   "median_sqft": 2300.0,
+   "lat": 47.68066140350877,
+   "long": -122.11919122807018
+  },
+  {
+   "zipcode": "98122",
+   "area": "Seattle \u00b7 Central District",
+   "sales": 284,
+   "median_price": 572000.0,
+   "median_ppsf": 354.66322596192464,
+   "median_sqft": 1635.0,
+   "lat": 47.61006338028168,
+   "long": -122.29989436619721
+  },
+  {
+   "zipcode": "98029",
+   "area": "Issaquah",
+   "sales": 317,
+   "median_price": 571500.0,
+   "median_ppsf": 271.38157894736844,
+   "median_sqft": 2080.0,
+   "lat": 47.559623028391165,
+   "long": -122.0055615141956
+  },
+  {
+   "zipcode": "98115",
+   "area": "Seattle \u00b7 Wedgwood",
+   "sales": 574,
+   "median_price": 568750.0,
+   "median_ppsf": 336.9967793880837,
+   "median_sqft": 1700.0,
+   "lat": 47.68549163763066,
+   "long": -122.30184843205575
+  },
+  {
+   "zipcode": "98027",
+   "area": "Issaquah",
+   "sales": 405,
+   "median_price": 567500.0,
+   "median_ppsf": 250.2155172413793,
+   "median_sqft": 2350.0,
+   "lat": 47.521327160493826,
+   "long": -122.04318765432099
+  },
+  {
+   "zipcode": "98116",
+   "area": "Seattle \u00b7 West Seattle",
+   "sales": 327,
+   "median_price": 565500.0,
+   "median_ppsf": 335.5670103092784,
+   "median_sqft": 1740.0,
+   "lat": 47.57394097859327,
+   "long": -122.39362079510704
+  },
+  {
+   "zipcode": "98007",
+   "area": "Bellevue",
+   "sales": 139,
+   "median_price": 560000.0,
+   "median_ppsf": 290.0925925925926,
+   "median_sqft": 2100.0,
+   "lat": 47.61080431654676,
+   "long": -122.14205755395686
+  },
+  {
+   "zipcode": "98103",
+   "area": "Seattle \u00b7 Fremont",
+   "sales": 597,
+   "median_price": 550000.0,
+   "median_ppsf": 359.93485342019545,
+   "median_sqft": 1510.0,
+   "lat": 47.67598860971524,
+   "long": -122.34411725293131
+  },
+  {
+   "zipcode": "98117",
+   "area": "Seattle \u00b7 Crown Hill",
+   "sales": 544,
+   "median_price": 545000.0,
+   "median_ppsf": 344.21183888575194,
+   "median_sqft": 1550.0,
+   "lat": 47.68692444852941,
+   "long": -122.3785275735294
+  },
+  {
+   "zipcode": "98177",
+   "area": "Shoreline",
+   "sales": 246,
+   "median_price": 545000.0,
+   "median_ppsf": 271.045053583145,
+   "median_sqft": 2095.0,
+   "lat": 47.74244024390245,
+   "long": -122.36927642276423
+  },
+  {
+   "zipcode": "98008",
+   "area": "Bellevue",
+   "sales": 277,
+   "median_price": 542000.0,
+   "median_ppsf": 289.09090909090907,
+   "median_sqft": 1950.0,
+   "lat": 47.613758122743675,
+   "long": -122.1159963898917
+  },
+  {
+   "zipcode": "98107",
+   "area": "Seattle \u00b7 Ballard",
+   "sales": 261,
+   "median_price": 529950.0,
+   "median_ppsf": 371.7105263157895,
+   "median_sqft": 1450.0,
+   "lat": 47.6697429118774,
+   "long": -122.37527203065135
+  },
+  {
+   "zipcode": "98072",
+   "area": "Woodinville",
+   "sales": 272,
+   "median_price": 517500.0,
+   "median_ppsf": 242.08401151871792,
+   "median_sqft": 2260.0,
+   "lat": 47.750933823529415,
+   "long": -122.13197058823529
+  },
+  {
+   "zipcode": "98065",
+   "area": "Snoqualmie",
+   "sales": 303,
+   "median_price": 500000.0,
+   "median_ppsf": 206.31970260223048,
+   "median_sqft": 2440.0,
+   "lat": 47.531844554455446,
+   "long": -121.8625214521452
+  },
+  {
+   "zipcode": "98136",
+   "area": "Seattle \u00b7 Fauntleroy",
+   "sales": 259,
+   "median_price": 489950.0,
+   "median_ppsf": 317.8169014084507,
+   "median_sqft": 1590.0,
+   "lat": 47.53868378378378,
+   "long": -122.38813513513513
+  },
+  {
+   "zipcode": "98070",
+   "area": "Vashon",
+   "sales": 114,
+   "median_price": 471250.0,
+   "median_ppsf": 250.33298484365218,
+   "median_sqft": 1943.0,
+   "lat": 47.41707456140351,
+   "long": -122.46334210526317
+  },
+  {
+   "zipcode": "98011",
+   "area": "Bothell",
+   "sales": 194,
+   "median_price": 470000.0,
+   "median_ppsf": 221.37370200958182,
+   "median_sqft": 2200.0,
+   "lat": 47.75510515463917,
+   "long": -122.20114948453609
+  },
+  {
+   "zipcode": "98024",
+   "area": "Fall City",
+   "sales": 78,
+   "median_price": 462500.0,
+   "median_ppsf": 243.1961639743741,
+   "median_sqft": 1960.0,
+   "lat": 47.5587423076923,
+   "long": -121.9055
+  },
+  {
+   "zipcode": "98144",
+   "area": "Seattle \u00b7 Mount Baker",
+   "sales": 331,
+   "median_price": 450000.0,
+   "median_ppsf": 301.7241379310345,
+   "median_sqft": 1630.0,
+   "lat": 47.58646586102719,
+   "long": -122.29883081570998
+  },
+  {
+   "zipcode": "98034",
+   "area": "Kirkland",
+   "sales": 534,
+   "median_price": 445000.0,
+   "median_ppsf": 255.1500884329678,
+   "median_sqft": 1830.0,
+   "lat": 47.72091535580524,
+   "long": -122.20684456928839
+  },
+  {
+   "zipcode": "98028",
+   "area": "Kenmore",
+   "sales": 282,
+   "median_price": 442500.0,
+   "median_ppsf": 221.50407539480386,
+   "median_sqft": 2075.0,
+   "lat": 47.75512163120567,
+   "long": -122.24596808510637
+  },
+  {
+   "zipcode": "98059",
+   "area": "Renton",
+   "sales": 464,
+   "median_price": 435000.0,
+   "median_ppsf": 196.4825879353016,
+   "median_sqft": 2280.0,
+   "lat": 47.492743534482756,
+   "long": -122.13912931034484
+  },
+  {
+   "zipcode": "98125",
+   "area": "Seattle \u00b7 Lake City",
+   "sales": 401,
+   "median_price": 425000.0,
+   "median_ppsf": 264.1869918699187,
+   "median_sqft": 1600.0,
+   "lat": 47.717141645885285,
+   "long": -122.30139650872817
+  },
+  {
+   "zipcode": "98014",
+   "area": "Carnation",
+   "sales": 117,
+   "median_price": 415000.0,
+   "median_ppsf": 207.32323232323233,
+   "median_sqft": 1930.0,
+   "lat": 47.67226239316239,
+   "long": -121.85041025641026
+  },
+  {
+   "zipcode": "98019",
+   "area": "Duvall",
+   "sales": 190,
+   "median_price": 401250.0,
+   "median_ppsf": 197.24801837506755,
+   "median_sqft": 2110.0,
+   "lat": 47.73709578947368,
+   "long": -121.95483157894738
+  },
+  {
+   "zipcode": "98045",
+   "area": "North Bend",
+   "sales": 216,
+   "median_price": 398250.0,
+   "median_ppsf": 209.58034736347992,
+   "median_sqft": 1820.0,
+   "lat": 47.473333796296295,
+   "long": -121.75902777777776
+  },
+  {
+   "zipcode": "98126",
+   "area": "Seattle \u00b7 West Seattle",
+   "sales": 349,
+   "median_price": 398000.0,
+   "median_ppsf": 274.5098039215686,
+   "median_sqft": 1460.0,
+   "lat": 47.544887965616034,
+   "long": -122.37530372492837
+  },
+  {
+   "zipcode": "98166",
+   "area": "Burien",
+   "sales": 244,
+   "median_price": 390000.0,
+   "median_ppsf": 212.64975334742775,
+   "median_sqft": 1935.0,
+   "lat": 47.45520286885245,
+   "long": -122.35015983606557
+  },
+  {
+   "zipcode": "98056",
+   "area": "Renton",
+   "sales": 402,
+   "median_price": 380000.0,
+   "median_ppsf": 204.8728094968909,
+   "median_sqft": 1945.0,
+   "lat": 47.5095843283582,
+   "long": -122.1826990049751
+  },
+  {
+   "zipcode": "98133",
+   "area": "Seattle \u00b7 Bitter Lake",
+   "sales": 483,
+   "median_price": 375000.0,
+   "median_ppsf": 245.83333333333334,
+   "median_sqft": 1510.0,
+   "lat": 47.735472877846796,
+   "long": -122.34368115942029
+  },
+  {
+   "zipcode": "98155",
+   "area": "Shoreline",
+   "sales": 439,
+   "median_price": 375000.0,
+   "median_ppsf": 235.0,
+   "median_sqft": 1660.0,
+   "lat": 47.75509225512529,
+   "long": -122.30362870159455
+  },
+  {
+   "zipcode": "98118",
+   "area": "Seattle \u00b7 Columbia City",
+   "sales": 494,
+   "median_price": 370000.0,
+   "median_ppsf": 242.042004048583,
+   "median_sqft": 1600.0,
+   "lat": 47.54389109311741,
+   "long": -122.27564170040486
+  },
+  {
+   "zipcode": "98010",
+   "area": "Black Diamond",
+   "sales": 97,
+   "median_price": 359999.0,
+   "median_ppsf": 193.26241134751774,
+   "median_sqft": 1904.0,
+   "lat": 47.332973195876285,
+   "long": -121.99885567010308
+  },
+  {
+   "zipcode": "98108",
+   "area": "Seattle \u00b7 Georgetown",
+   "sales": 183,
+   "median_price": 346500.0,
+   "median_ppsf": 209.0551181102362,
+   "median_sqft": 1650.0,
+   "lat": 47.54983224043716,
+   "long": -122.3068469945355
+  },
+  {
+   "zipcode": "98038",
+   "area": "Maple Valley",
+   "sales": 586,
+   "median_price": 342750.0,
+   "median_ppsf": 170.91269841269843,
+   "median_sqft": 2000.0,
+   "lat": 47.37039846416383,
+   "long": -122.03177133105802
+  },
+  {
+   "zipcode": "98058",
+   "area": "Renton",
+   "sales": 447,
+   "median_price": 335000.0,
+   "median_ppsf": 173.78048780487805,
+   "median_sqft": 1980.0,
+   "lat": 47.44603400447428,
+   "long": -122.14602237136465
+  },
+  {
+   "zipcode": "98146",
+   "area": "Burien",
+   "sales": 270,
+   "median_price": 319950.0,
+   "median_ppsf": 205.35032715376227,
+   "median_sqft": 1575.0,
+   "lat": 47.50214407407407,
+   "long": -122.35908148148147
+  },
+  {
+   "zipcode": "98106",
+   "area": "Seattle \u00b7 Delridge",
+   "sales": 322,
+   "median_price": 315000.0,
+   "median_ppsf": 216.0977988297576,
+   "median_sqft": 1410.0,
+   "lat": 47.53644658385093,
+   "long": -122.3567795031056
+  },
+  {
+   "zipcode": "98092",
+   "area": "Auburn",
+   "sales": 350,
+   "median_price": 309840.0,
+   "median_ppsf": 149.36694964871194,
+   "median_sqft": 2120.0,
+   "lat": 47.30179314285714,
+   "long": -122.16795714285715
+  },
+  {
+   "zipcode": "98055",
+   "area": "Renton",
+   "sales": 257,
+   "median_price": 298000.0,
+   "median_ppsf": 174.66666666666666,
+   "median_sqft": 1710.0,
+   "lat": 47.45809066147859,
+   "long": -122.20241245136185
+  },
+  {
+   "zipcode": "98042",
+   "area": "Kent",
+   "sales": 546,
+   "median_price": 293250.0,
+   "median_ppsf": 159.25884955752213,
+   "median_sqft": 1925.0,
+   "lat": 47.3656771062271,
+   "long": -122.11553113553114
+  },
+  {
+   "zipcode": "98031",
+   "area": "Kent",
+   "sales": 271,
+   "median_price": 288400.0,
+   "median_ppsf": 157.06806282722513,
+   "median_sqft": 1840.0,
+   "lat": 47.40379704797048,
+   "long": -122.18933579335793
+  },
+  {
+   "zipcode": "98030",
+   "area": "Kent",
+   "sales": 253,
+   "median_price": 283000.0,
+   "median_ppsf": 152.45901639344262,
+   "median_sqft": 1890.0,
+   "lat": 47.36894782608696,
+   "long": -122.19022134387352
+  },
+  {
+   "zipcode": "98022",
+   "area": "Enumclaw",
+   "sales": 231,
+   "median_price": 280000.0,
+   "median_ppsf": 165.625,
+   "median_sqft": 1670.0,
+   "lat": 47.21121688311688,
+   "long": -121.99560173160172
+  },
+  {
+   "zipcode": "98178",
+   "area": "Seattle \u00b7 Rainier Beach",
+   "sales": 256,
+   "median_price": 280000.0,
+   "median_ppsf": 176.9703255545952,
+   "median_sqft": 1740.0,
+   "lat": 47.499343359375004,
+   "long": -122.2471015625
+  },
+  {
+   "zipcode": "98148",
+   "area": "Burien",
+   "sales": 56,
+   "median_price": 279000.0,
+   "median_ppsf": 182.16715865312455,
+   "median_sqft": 1575.0,
+   "lat": 47.437014285714284,
+   "long": -122.32941071428571
+  },
+  {
+   "zipcode": "98003",
+   "area": "Federal Way",
+   "sales": 276,
+   "median_price": 269500.0,
+   "median_ppsf": 155.17139712241527,
+   "median_sqft": 1785.0,
+   "lat": 47.31560833333334,
+   "long": -122.3101050724638
+  },
+  {
+   "zipcode": "98023",
+   "area": "Federal Way",
+   "sales": 489,
+   "median_price": 269000.0,
+   "median_ppsf": 145.66326530612244,
+   "median_sqft": 1900.0,
+   "lat": 47.30865398773006,
+   "long": -122.36444785276073
+  },
+  {
+   "zipcode": "98198",
+   "area": "Des Moines",
+   "sales": 273,
+   "median_price": 267000.0,
+   "median_ppsf": 172.77227722772278,
+   "median_sqft": 1630.0,
+   "lat": 47.390583882783886,
+   "long": -122.31598534798533
+  },
+  {
+   "zipcode": "98188",
+   "area": "SeaTac",
+   "sales": 133,
+   "median_price": 265000.0,
+   "median_ppsf": 165.0793650793651,
+   "median_sqft": 1740.0,
+   "lat": 47.4470909774436,
+   "long": -122.28076691729323
+  },
+  {
+   "zipcode": "98001",
+   "area": "Auburn",
+   "sales": 354,
+   "median_price": 260000.0,
+   "median_ppsf": 147.6612243792814,
+   "median_sqft": 1830.0,
+   "lat": 47.309420621468924,
+   "long": -122.27081355932204
+  },
+  {
+   "zipcode": "98032",
+   "area": "Kent",
+   "sales": 121,
+   "median_price": 250000.0,
+   "median_ppsf": 146.25850340136054,
+   "median_sqft": 1730.0,
+   "lat": 47.37324214876033,
+   "long": -122.27980991735541
+  },
+  {
+   "zipcode": "98168",
+   "area": "Tukwila",
+   "sales": 252,
+   "median_price": 241250.0,
+   "median_ppsf": 167.30769230769232,
+   "median_sqft": 1430.0,
+   "lat": 47.48981111111111,
+   "long": -122.30799603174603
+  },
+  {
+   "zipcode": "98002",
+   "area": "Auburn",
+   "sales": 194,
+   "median_price": 235000.0,
+   "median_ppsf": 147.74297977593483,
+   "median_sqft": 1582.0,
+   "lat": 47.30883041237113,
+   "long": -122.21324226804123
+  }
+ ]
+}

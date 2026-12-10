@@ -1,0 +1,263 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Staked: primitives ───────────────────────── */
+@theme {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-martian), ui-monospace, monospace;
+
+  --color-ink: #121614;
+  --color-ink-2: #1a1f1c;
+  --color-ink-3: #252b27;
+  --color-ink-line: #333a35;
+  --color-vellum: #eef0ec;
+  --color-paper: #f8f9f6;
+  --color-concrete: #d5d8d2;
+  --color-graphite: #565d58;
+  --color-fog: #a6ada7;
+
+  --color-flag: #ff3e8a;
+  --color-flag-ink: #b80f59;
+  --color-flag-soft: #ffd3e4;
+  --color-chalk: #2f6bff;
+  --color-chalk-ink: #1d4fcf;
+  --color-chalk-soft: #d7e3ff;
+  --color-stake: #b9874e;
+  --color-stake-ink: #7d5527;
+
+  /* APWA uniform utility-marking colours, used as state / data colours */
+  --color-apwa-green: #2ba84a;
+  --color-apwa-yellow: #f2c200;
+  --color-apwa-orange: #ff7a1a;
+  --color-apwa-red: #e5322d;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-quick: cubic-bezier(0.4, 0, 1, 1);
+
+  --text-display: clamp(2rem, 0.55rem + 6vw, 5.75rem);
+  --text-title: clamp(2rem, 1.1rem + 3vw, 3.5rem);
+}
+
+/* ───────────────────────── semantic layer ───────────────────────── */
+:root {
+  --surface: var(--color-vellum);
+  --surface-raised: var(--color-paper);
+  --surface-sunk: #e3e6e1;
+  --text: var(--color-ink);
+  --text-muted: var(--color-graphite);
+  --line: var(--color-concrete);
+  --line-strong: #b7bcb5;
+  --accent: var(--color-flag);
+  --accent-text: var(--color-flag-ink);
+  --link: var(--color-chalk-ink);
+  --rail: var(--color-ink);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #151917;
+    --surface-raised: #1c211e;
+    --surface-sunk: #101311;
+    --text: #e9ece8;
+    --text-muted: #a3aaa4;
+    --line: #2e3531;
+    --line-strong: #434b46;
+    --accent-text: #ff6ea6;
+    --link: #8fb0ff;
+    --rail: #0c0f0d;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-raised: var(--surface-raised);
+  --color-sunk: var(--surface-sunk);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent-text: var(--accent-text);
+  --color-link: var(--link);
+  --color-rail: var(--rail);
+}
+
+/* sections that are always drawn on vellum, whatever the OS theme */
+.theme-light {
+  --surface: var(--color-vellum);
+  --surface-raised: var(--color-paper);
+  --surface-sunk: #e3e6e1;
+  --text: var(--color-ink);
+  --text-muted: var(--color-graphite);
+  --line: var(--color-concrete);
+  --line-strong: #b7bcb5;
+  --accent-text: var(--color-flag-ink);
+  --link: var(--color-chalk-ink);
+  color-scheme: light;
+}
+
+/* ───────────────────────── base ───────────────────────── */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+  caret-color: var(--color-flag);
+}
+
+::selection {
+  background: var(--color-flag);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-chalk);
+  outline-offset: 3px;
+}
+
+/* measurement voice: always tabular */
+.font-mono,
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+.display {
+  font-family: var(--font-sans);
+  font-variation-settings: "wdth" 125;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+  text-wrap: balance;
+}
+
+.title {
+  font-variation-settings: "wdth" 118;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.prose-measure {
+  max-width: 64ch;
+  text-wrap: pretty;
+}
+
+a {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+/* Lenis smooth scrolling */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* SplitText line masks */
+.line-mask {
+  overflow: clip;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+/* flagging tape flutter, used by stake markers */
+@keyframes tape-flutter {
+  0%, 100% { transform: rotate(-4deg) skewY(0deg); }
+  50% { transform: rotate(6deg) skewY(-6deg); }
+}
+
+@keyframes stake-drive {
+  0% { transform: translateY(-140%); opacity: 0; }
+  60% { transform: translateY(6%); opacity: 1; }
+  100% { transform: translateY(0); }
+}
+
+@keyframes dash-march {
+  to { stroke-dashoffset: -24; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* map stakes */
+.hw-stake {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hw-stake--subject svg {
+  animation: stake-drive 0.7s var(--ease-out-expo) both;
+  filter: drop-shadow(0 4px 3px rgba(18, 22, 20, 0.35));
+}
+.hw-stake .hw-tape {
+  animation: tape-flutter 1.6s ease-in-out infinite;
+}
+.hw-chip {
+  position: absolute;
+  left: 22px;
+  top: 2px;
+  white-space: nowrap;
+  background: var(--color-paper);
+  border: 1px solid var(--color-concrete);
+  color: var(--color-ink);
+  font-size: 11px;
+  padding: 1px 5px;
+  transition: background-color 0.15s, color 0.15s;
+}
+.hw-stake.is-active .hw-chip {
+  background: var(--color-ink);
+  color: var(--color-vellum);
+  border-color: var(--color-ink);
+}
+.hw-stake.is-active {
+  z-index: 2;
+}
+
+/* MapLibre: keep attribution legible in our palette */
+.maplibregl-ctrl-attrib {
+  font-family: var(--font-sans);
+  font-size: 10px !important;
+  background: color-mix(in oklab, var(--surface) 80%, transparent) !important;
+}
+.maplibregl-ctrl-attrib a { color: var(--text-muted) !important; }

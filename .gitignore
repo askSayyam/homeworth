@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/models/
+backend/data/raw/*/*.csv
+backend/data/processed/
+
+# node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# source media (large); generated frame sequences live in frontend/public/hero
+assets-src/
+
+# tooling
+.impeccable/
+.claude/settings.local.json
+.claude/skills/

@@ -1,0 +1,10 @@
+{
+  "dataset_version": 1,
+  "source": "kaggle:harlfoxem/housesalesprediction",
+  "rows_read": 21613,
+  "rows_accepted": 21603,
+  "rows_rejected": 10,
+  "columns": 21,
+  "sha256": "d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e",
+  "gathered_at": "2026-12-10T11:22:30.089368+00:00"
+}

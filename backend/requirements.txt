@@ -1,0 +1,16 @@
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+pydantic-settings>=2.6
+email-validator>=2.2
+python-multipart>=0.0.20
+pymongo==4.20.2
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+pandas==3.1.2
+numpy>=2.1
+scikit-learn==1.9.1
+joblib>=1.4
+kagglehub==1.0.3
+# tests
+pytest>=8.3
+httpx>=0.28
