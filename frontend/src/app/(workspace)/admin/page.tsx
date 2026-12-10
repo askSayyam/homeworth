@@ -288,7 +288,7 @@ function Logs() {
         <StateBlock kind="empty" title="No predictions match these filters." />
       ) : (
         <>
-          <p className="num text-xs text-muted">{count(list.data!.total)} predictions</p>
+          <p className="num text-xs text-muted">{count(list.data!.total)} {list.data!.total === 1 ? "prediction" : "predictions"}</p>
           <div className="overflow-x-auto border border-line bg-raised">
             <table className="w-full min-w-[48rem] text-sm">
               <caption className="sr-only">All prediction logs</caption>

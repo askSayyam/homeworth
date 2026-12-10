@@ -7,7 +7,7 @@
  */
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { StakeMark } from "@/components/StakeMark";
 import { useAuth } from "@/hooks/useAuth";
 import { IconChart, IconLedger, IconMap, IconOut, IconShield } from "./Icons";
@@ -24,9 +24,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const router = useRouter();
   const needsAdmin = path.startsWith("/admin");
+  // set while signing out so the guard below sends you home, not to /login
+  const leaving = useRef(false);
+  const signOut = async () => {
+    leaving.current = true;
+    await logout();
+    router.replace("/");
+  };
 
   useEffect(() => {
-    if (status === "anonymous") router.replace(`/login?next=${encodeURIComponent(path)}`);
+    if (status === "anonymous" && !leaving.current) router.replace(`/login?next=${encodeURIComponent(path)}`);
     else if (status === "authenticated" && needsAdmin && user?.role !== "admin") router.replace("/app");
   }, [status, user, needsAdmin, path, router]);
 
@@ -71,10 +78,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             {user?.email} · {user?.role}
           </p>
           <button
-            onClick={async () => {
-              await logout();
-              router.replace("/");
-            }}
+            onClick={signOut}
             className="mt-3 flex h-10 w-full items-center gap-3 px-3 text-sm text-fog transition-colors hover:bg-ink-3 hover:text-vellum"
           >
             <IconOut className="h-5 w-5" /> Sign out
@@ -89,10 +93,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <span className="title">HomeWorth</span>
         </Link>
         <button
-          onClick={async () => {
-            await logout();
-            router.replace("/");
-          }}
+          onClick={signOut}
           className="flex h-10 items-center gap-2 px-2 text-sm text-fog"
         >
           <IconOut className="h-5 w-5" /> Sign out
