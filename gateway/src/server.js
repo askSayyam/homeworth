@@ -125,4 +125,6 @@ app.use((err, _req, res, _next) => {
   res.status(503).json({ error: { code: "database_unavailable", message: "Market data is not available right now." } });
 });
 
-app.listen(PORT, () => console.log(`[gateway] market stats on http://localhost:${PORT}`));
+if (!process.env.VERCEL) app.listen(PORT, () => console.log(`[gateway] market stats on http://localhost:${PORT}`));
+
+export default app;

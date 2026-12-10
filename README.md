@@ -90,6 +90,16 @@ MongoDB     users, raw_houses, listings (2dsphere), predictions,
 
 Interactive docs are at http://localhost:8000/docs.
 
+## Live deployment
+
+| Service | URL |
+|---|---|
+| Frontend (Next.js) | https://frontend-sandy-nu-qjc6glvrjf.vercel.app |
+| API (FastAPI) | https://homeworth-api.vercel.app (docs at `/docs`) |
+| Gateway (Express) | https://homeworth-gateway.vercel.app |
+
+All three run on Vercel; the database is MongoDB Atlas (free M0). Retraining the model is disabled on the hosted API (serverless functions cannot run long jobs): run `python -m pipeline.run` locally against the Atlas `MONGO_URI`, then redeploy `backend/`.
+
 ## Setup and run (Windows, PowerShell)
 
 Prerequisites: Python 3.11+, Node 20+, MongoDB Community Server running on `localhost:27017`. To install MongoDB: `winget install MongoDB.Server`.
@@ -99,7 +109,7 @@ Prerequisites: Python 3.11+, Node 20+, MongoDB Community Server running on `loca
 ```powershell
 cd backend
 python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\pip install -r requirements-dev.txt
 copy .env.example .env   # then set JWT_SECRET and ADMIN_PASSWORD
 .venv\Scripts\python -m pipeline.run        # downloads data, trains, evaluates (~1-2 min)
 .venv\Scripts\python -m app.seed_admin      # creates the admin from ADMIN_EMAIL / ADMIN_PASSWORD

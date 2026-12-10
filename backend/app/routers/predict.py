@@ -12,15 +12,18 @@ from app.deps import CurrentUser
 from app.errors import ModelUnavailable
 from app.schemas import Comparable, HouseFeatures, Page, PredictionLog, PredictResponse
 from app.services.comps import find_comparables, find_comparables_offline
-from app.services.model_service import ModelBundle
+from app.services.model_service import ModelBundle, load_bundle
 
 router = APIRouter(tags=["predict"])
 
 
 def bundle(request: Request) -> ModelBundle:
     b: ModelBundle | None = getattr(request.app.state, "model", None)
-    if b is None:
-        raise ModelUnavailable("The model is not loaded. An admin can retrain or reload it.")
+    if b is None:  # serverless hosts may skip the lifespan event: load on first use
+        try:
+            b = request.app.state.model = load_bundle()
+        except Exception:
+            raise ModelUnavailable("The model is not loaded. An admin can retrain or reload it.")
     return b
 
 

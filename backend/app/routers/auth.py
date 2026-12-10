@@ -31,8 +31,9 @@ def user_public(doc: dict) -> UserPublic:
 def _issue(response: Response, user: dict) -> Token:
     access, expires = create_token(str(user["_id"]), user["role"], "access")
     refresh, refresh_ttl = create_token(str(user["_id"]), user["role"], "refresh")
-    response.set_cookie(REFRESH_COOKIE, refresh, max_age=refresh_ttl, httponly=True, samesite="lax",
-                        secure=get_settings().frontend_origin.startswith("https"), path="/auth")
+    secure = get_settings().frontend_origin.startswith("https")
+    response.set_cookie(REFRESH_COOKIE, refresh, max_age=refresh_ttl, httponly=True,
+                        samesite="none" if secure else "lax", secure=secure, path="/auth")
     return Token(access_token=access, expires_in=expires, user=user_public(user))
 
 

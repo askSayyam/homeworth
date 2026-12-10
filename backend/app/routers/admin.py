@@ -2,6 +2,7 @@
 user's prediction log, reload the model, and retrain it end to end."""
 from __future__ import annotations
 
+import os
 import re
 import threading
 from datetime import datetime, timezone
@@ -133,6 +134,9 @@ def _run_retrain(app: FastAPI) -> None:
 
 @router.post("/model/retrain", status_code=status.HTTP_202_ACCEPTED)
 async def retrain(request: Request, tasks: BackgroundTasks, _: AdminUser) -> dict:
+    if os.environ.get("VERCEL"):
+        raise AppError("Retraining needs a long-running host. Run `python -m pipeline.run` locally, then redeploy.",
+                       code="retrain_unavailable", status_code=501)
     if not _retrain_lock.acquire(blocking=False):
         raise AppError("A retraining run is already in progress.", code="retrain_running", status_code=409)
     request.app.state.retrain = {

@@ -50,6 +50,10 @@ def create_app() -> FastAPI:
     for r in (auth.router, predict.router, properties.router, metrics.router, admin.router):
         app.include_router(r)
 
+    @app.get("/", include_in_schema=False)
+    async def root() -> dict:
+        return {"name": "HomeWorth API", "docs": "/docs", "health": "/health"}
+
     @app.get("/health", tags=["meta"])
     async def health() -> dict:
         m = getattr(app.state, "model", None)
