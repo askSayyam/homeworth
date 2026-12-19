@@ -215,7 +215,8 @@ export function HeroScroll() {
       const h1 = section.current.querySelector("h1");
       if (!h1) return;
       const split = SplitText.create(h1, { type: "lines", mask: "lines", linesClass: "line-mask-inner" });
-      gsap.from(split.lines, { yPercent: 110, duration: 1.2, stagger: 0.09, ease: "expo.out" });
+      // drop the clipping masks once the lines have landed, so wide glyphs are never cut
+      gsap.from(split.lines, { yPercent: 110, duration: 1.2, stagger: 0.09, ease: "expo.out", onComplete: () => split.revert() });
       gsap.from(section.current.querySelectorAll("[data-intro]"), { y: 18, opacity: 0, duration: 1, stagger: 0.08, delay: 0.35, ease: "expo.out" });
       return () => split.revert();
     },
@@ -264,7 +265,7 @@ export function HeroScroll() {
 
         <div className="relative mx-auto flex h-full max-w-[1400px] flex-col justify-between px-5 pb-5 pt-28 sm:px-8 sm:pb-8 sm:pt-36">
           <div className="relative">
-            <div data-headline className="max-w-[46rem]">
+            <div data-headline className="max-w-[54rem]">
               <h1 className="display text-[length:var(--text-display)] text-vellum">Every home starts as a measurement.</h1>
               <p data-intro className="prose-measure mt-6 max-w-[30rem] text-lg leading-relaxed text-fog">
                 HomeWorth values King County homes from {count(metrics.pipeline.clean.rows_after)} real sales, a gradient-boosted model, and

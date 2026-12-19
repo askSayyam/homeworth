@@ -6,17 +6,15 @@ A secure, full-stack AI web application. Pick a neighbourhood or drop a stake on
 
 | Member | Roll number |
 |---|---|
-| _Member One_ | _——_ |
-| _Member Two_ | _——_ |
-| _Member Three_ | _——_ |
-
-> Fill the names in here and in `frontend/src/site.config.ts` (the footer title block).
+| Sayyam Satti |241431|
+| Hadia Naveed |241457|
+| Aruj Fatima |241462|
 
 ## Problem
 
 House prices are hard to judge from the outside. HomeWorth learns from **21,613 King County (Seattle area) sales, May 2014 – May 2015** ([Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction), 21 columns), and predicts a home's sale price. It is a regression problem.
 
-**Final model (v2, gradient boosting), scored on 4,205 held-out homes:**
+**Final model (v4, gradient boosting), scored on 4,205 held-out homes:**
 
 | R² | MAE | RMSE | MAPE | 80% range coverage |
 |---|---|---|---|---|
@@ -28,6 +26,7 @@ House prices are hard to judge from the outside. HomeWorth learns from **21,613 
 |---|---|
 | ![Hero: the house built by scrolling, valuation landing at dusk](docs/screenshots/hero-dusk.jpg) | ![Hero mid-scroll: survey callouts attach as the frame rises](docs/screenshots/hero-framing.jpg) |
 | ![Workspace: estimate, range and comparables on the map](docs/screenshots/workspace.jpg) | ![Metrics: actual vs predicted from the live API](docs/screenshots/metrics.jpg) |
+| ![Leaderboard (ISR): every trained model ranked by held-out RMSE, with R², MAE and RMSE](docs/screenshots/leaderboard.jpg) | ![Method page (SSG): final held-out metrics, R² 0.890, MAE $57k, RMSE $89k](docs/screenshots/evaluate.jpg) |
 | ![Landing map: $/sqft heat of real sales](docs/screenshots/map-story.jpg) | |
 
 ## Architecture
@@ -94,7 +93,7 @@ Interactive docs are at http://localhost:8000/docs.
 
 | Service | URL |
 |---|---|
-| Frontend (Next.js) | https://frontend-sandy-nu-qjc6glvrjf.vercel.app |
+| Frontend (Next.js) | https://homeworth-web.vercel.app |
 | API (FastAPI) | https://homeworth-api.vercel.app (docs at `/docs`) |
 | Gateway (Express) | https://homeworth-gateway.vercel.app |
 
