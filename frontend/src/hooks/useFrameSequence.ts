@@ -30,13 +30,18 @@ export function useFrameSequence(): State {
     let cancelled = false;
     const fonts = document.fonts?.ready ?? Promise.resolve();
 
-    fetch("/hero/manifest.json", { cache: "force-cache" })
+    // Phones keep the procedural drawing: the 16:9 video cropped to a tall
+    // screen would cut the house off, and it saves ~3 MB of downloads.
+    const narrow = window.innerWidth < 760;
+    // "no-cache" revalidates the tiny manifest, so a stale cached 404 from
+    // before the frames existed can't hide them
+    (narrow ? Promise.reject() : fetch("/hero/manifest.json", { cache: "no-cache" }))
       .then((r) => (r.ok ? (r.json() as Promise<FrameManifest>) : Promise.reject()))
       .then(async (m) => {
         if (cancelled) return;
         setManifest(m);
         frames.current = new Array(m.count).fill(null);
-        const pattern = window.innerWidth < 760 ? m.mobile : m.desktop;
+        const pattern = m.desktop;
         const priority = Array.from({ length: m.count }, (_, i) => i).filter((i) => i % 4 === 0 || i === m.count - 1);
         const rest = Array.from({ length: m.count }, (_, i) => i).filter((i) => !priority.includes(i));
         let done = 0;

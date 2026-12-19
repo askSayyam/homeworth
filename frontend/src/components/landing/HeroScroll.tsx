@@ -28,6 +28,16 @@ const STAGES: [number, string][] = [
   [0.86, "Handed over"],
 ];
 
+/** stage labels timed to the generated video (five ~3 s clips, one per stage) */
+const VIDEO_STAGES: [number, string][] = [
+  [0, "Lot staked"],
+  [0.05, "Slab poured"],
+  [0.2, "Framing"],
+  [0.4, "Sheathed and clad"],
+  [0.6, "Glazed"],
+  [0.8, "Handed over"],
+];
+
 function distanceKm(lat: number, lon: number) {
   const R = 6371;
   const toR = (d: number) => (d * Math.PI) / 180;
@@ -200,12 +210,13 @@ export function HeroScroll() {
         animation: tl,
         onUpdate: (self) => {
           target.current = self.progress;
-          const stage = [...STAGES].reverse().find(([at]) => self.progress >= at);
+          const stages = seq.mode === "frames" ? VIDEO_STAGES : STAGES;
+          const stage = [...stages].reverse().find(([at]) => self.progress >= at);
           if (stageRef.current && stage) stageRef.current.textContent = stage[1];
         },
       });
     },
-    { dependencies: [vp, reduced, anchors], scope: section, revertOnUpdate: true },
+    { dependencies: [vp, reduced, anchors, seq.mode], scope: section, revertOnUpdate: true },
   );
 
   /* headline entrance once the loader has lifted */

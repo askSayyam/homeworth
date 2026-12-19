@@ -137,12 +137,14 @@ npm run dev            # http://localhost:3000
 # production check: npm run build  (shows ○ static and ISR 1m for /leaderboard)
 ```
 
-### Hero video (optional)
+### Hero video
 
-Without a video, the landing hero draws the house procedurally. To use a generated video instead:
+On screens 760 px and wider, the landing hero scrubs through a generated construction video as you scroll: lot staked → slab → framing → cladding → windows → dusk. It is five 3-second clips made with Google Flow, each started from the previous clip's last frame. Phones keep the procedural drawing, because a 16:9 frame cropped to a tall screen would cut the house off.
 
-1. Put the generated video at `assets-src/hero.mp4`.
-2. Run `npm run frames -- ../assets-src/hero.mp4` inside `frontend/`. The script writes the scroll-scrubbed WebP sequence to `frontend/public/hero/`.
+The frames (150 WebP images, about 3.3 MB) are already committed in `frontend/public/hero/`. To rebuild them from a new video:
+
+1. Put the video at `assets-src/hero.mp4` (git-ignored).
+2. Run `npm run frames -- ../assets-src/hero.mp4` inside `frontend/`. It rewrites `public/hero/d/` and keeps the `anchors` in `public/hero/manifest.json`. Those anchors are hand-measured positions (0–1) of the stakes, walls and roof that the scroll callouts attach to; re-measure them if the camera framing changes.
 
 ## Acknowledgements
 
