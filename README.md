@@ -141,10 +141,17 @@ npm run dev            # http://localhost:3000
 
 On screens 760 px and wider, the landing hero scrubs through a generated construction video as you scroll: lot staked → slab → framing → cladding → windows → dusk. It is five 3-second clips made with Google Flow, each started from the previous clip's last frame. Phones keep the procedural drawing, because a 16:9 frame cropped to a tall screen would cut the house off.
 
-The frames (150 WebP images, about 3.3 MB) are already committed in `frontend/public/hero/`. To rebuild them from a new video:
+The clips came out of Flow at 1280×720, so the frames were upscaled 2× to 2560×1440 with [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (`realesr-animevideov3` model, ncnn-vulkan build). Two WebP sets are committed in `frontend/public/hero/`: `d/` (1600 px, about 7 MB) for ordinary laptop screens and `hd/` (2560 px, about 11 MB) for high-density and large screens. The page picks one by screen width × pixel density, and loads every 8th frame first so scrolling works before the rest arrive.
+
+To rebuild them:
 
 1. Put the video at `assets-src/hero.mp4` (git-ignored).
-2. Run `npm run frames -- ../assets-src/hero.mp4` inside `frontend/`. It rewrites `public/hero/d/` and keeps the `anchors` in `public/hero/manifest.json`. Those anchors are hand-measured positions (0–1) of the stakes, walls and roof that the scroll callouts attach to; re-measure them if the camera framing changes.
+2. Extract 150 frames as PNGs and upscale them:
+   ```powershell
+   ffmpeg -i assets-src/hero.mp4 -vf fps=150/14.83 -frames:v 150 frames/frame_%04d.png
+   realesrgan-ncnn-vulkan.exe -i frames -o upscaled -n realesr-animevideov3 -s 2 -f png
+   ```
+3. Run `npm run frames -- path/to/upscaled` inside `frontend/` (or pass the `.mp4` directly to skip the upscale). It rewrites `public/hero/d/` and `public/hero/hd/` and keeps the `anchors` in `public/hero/manifest.json`. Those anchors are hand-measured positions (0–1) of the stakes, walls and roof that the scroll callouts attach to; re-measure them if the camera framing changes.
 
 ## Acknowledgements
 

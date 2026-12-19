@@ -3,13 +3,13 @@
 /**
  * useFrameSequence: preloads the hero's scroll-scrubbed image sequence and
  * reports real progress for the loader. Frames are fetched coarse-to-fine
- * (every 4th frame first) so scrubbing works before the full set arrives.
+ * (every 8th frame first) so scrubbing works before the full set arrives.
  * When /hero/manifest.json is missing it falls back to the procedural
  * drawing and reports progress from font loading only.
  */
 import { useEffect, useRef, useState } from "react";
 
-export type FrameManifest = { count: number; width: number; height: number; desktop: string; mobile: string; pad: number };
+export type FrameManifest = { count: number; width: number; height: number; desktop: string; hd?: string; mobile: string; pad: number };
 
 type State = {
   mode: "loading" | "frames" | "procedural";
@@ -41,8 +41,11 @@ export function useFrameSequence(): State {
         if (cancelled) return;
         setManifest(m);
         frames.current = new Array(m.count).fill(null);
-        const pattern = m.desktop;
-        const priority = Array.from({ length: m.count }, (_, i) => i).filter((i) => i % 4 === 0 || i === m.count - 1);
+        // 2560 px frames where the canvas needs them (retina laptops, big
+        // monitors); 1600 px everywhere else so nobody downloads extra
+        const physicalWidth = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
+        const pattern = m.hd && physicalWidth > 1700 ? m.hd : m.desktop;
+        const priority = Array.from({ length: m.count }, (_, i) => i).filter((i) => i % 8 === 0 || i === m.count - 1);
         const rest = Array.from({ length: m.count }, (_, i) => i).filter((i) => !priority.includes(i));
         let done = 0;
         const load = (i: number) =>

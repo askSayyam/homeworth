@@ -2,44 +2,59 @@
  * Turns the generated hero video into the scroll-scrubbed image sequence.
  *
  *   npm run frames -- ../assets-src/hero.mp4 [frameCount=150]
+ *   npm run frames -- path/to/upscaled-frames/      (frame_0001.png …)
  *
- * Writes public/hero/d/frame_0001.webp… (1600 px wide) and
- * public/hero/manifest.json. Wide screens pick the sequence up
- * automatically; phones (and any screen without the sequence) keep the
- * procedural survey drawing, because a 16:9 frame cropped to a tall phone
- * would cut the house off.
+ * The input is either the video itself or a folder of already-extracted
+ * frames (for example the Real-ESRGAN upscale of the video, see README).
+ * Writes two WebP sets plus public/hero/manifest.json:
+ *   public/hero/d/   1600 px wide, for ordinary laptop screens
+ *   public/hero/hd/  2560 px wide, for high-density and large screens
+ * Phones keep the procedural survey drawing, because a 16:9 frame cropped
+ * to a tall phone would cut the house off.
  */
 import { execFileSync, spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, rmSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import ffmpeg from "ffmpeg-static";
 
 const [, , input = "../assets-src/hero.mp4", countArg = "150"] = process.argv;
-const count = Number(countArg);
 const src = resolve(input);
 const out = resolve("public/hero");
+const fromFrames = statSync(src).isDirectory();
 
-// ffmpeg prints stream info (including Duration) on stderr, not stdout
-const info = spawnSync(ffmpeg, ["-i", src], { encoding: "utf8" }).stderr ?? "";
-const duration =
-  info.match(/Duration: (\d+):(\d+):([\d.]+)/)?.slice(1).reduce((acc, v, i) => acc + Number(v) * [3600, 60, 1][i], 0) ?? 0;
-if (!duration) throw new Error(`could not read the duration of ${src}`);
+let count = Number(countArg);
+let inputArgs;
+let fpsFilter = "";
+if (fromFrames) {
+  count = readdirSync(src).filter((f) => /^frame_\d{4}\.png$/.test(f)).length;
+  if (!count) throw new Error(`no frame_0001.png… files in ${src}`);
+  inputArgs = ["-start_number", "1", "-i", `${src}/frame_%04d.png`];
+} else {
+  // ffmpeg prints stream info (including Duration) on stderr, not stdout
+  const info = spawnSync(ffmpeg, ["-i", src], { encoding: "utf8" }).stderr ?? "";
+  const duration =
+    info.match(/Duration: (\d+):(\d+):([\d.]+)/)?.slice(1).reduce((acc, v, i) => acc + Number(v) * [3600, 60, 1][i], 0) ?? 0;
+  if (!duration) throw new Error(`could not read the duration of ${src}`);
+  inputArgs = ["-i", src];
+  fpsFilter = `fps=${count / duration},`;
+}
 
 function extract(dir, width, quality) {
   const target = `${out}/${dir}`;
   rmSync(target, { recursive: true, force: true });
   mkdirSync(target, { recursive: true });
-  const fps = duration ? count / duration : 15;
   execFileSync(
     ffmpeg,
-    ["-y", "-i", src, "-vf", `fps=${fps},scale=${width}:-2:flags=lanczos`, "-frames:v", String(count), "-c:v", "libwebp", "-quality", String(quality), "-preset", "photo", `${target}/frame_%04d.webp`],
+    ["-v", "error", "-y", ...inputArgs, "-vf", `${fpsFilter}scale=${width}:-2:flags=lanczos`, "-frames:v", String(count), "-c:v", "libwebp", "-quality", String(quality), "-preset", "photo", `${target}/frame_%04d.webp`],
     { stdio: "inherit" },
   );
   return readdirSync(target).length;
 }
 
 rmSync(`${out}/m`, { recursive: true, force: true }); // phones use the procedural drawing
-const n = extract("d", 1600, 72);
+const n = extract("d", 1600, 90);
+const nHd = extract("hd", 2560, 88);
+if (n !== nHd) throw new Error(`frame sets differ: ${n} vs ${nHd}`);
 
 // keep hand-measured anchors from an earlier run: they only change if the
 // camera framing of the video changes
@@ -54,6 +69,7 @@ writeFileSync(
       height: 900,
       pad: 4,
       desktop: "/hero/d/frame_{n}.webp",
+      hd: "/hero/hd/frame_{n}.webp",
       mobile: "/hero/d/frame_{n}.webp",
       // normalised (0–1) frame positions: the stakes from frame_0001, the
       // house (area, height, roof, stake) from the last frame
@@ -64,4 +80,4 @@ writeFileSync(
     2,
   ),
 );
-console.log(`wrote ${n} frames to public/hero/d`);
+console.log(`wrote ${n} frames to public/hero/d and public/hero/hd`);

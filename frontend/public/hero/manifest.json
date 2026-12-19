@@ -4,6 +4,7 @@
   "height": 900,
   "pad": 4,
   "desktop": "/hero/d/frame_{n}.webp",
+  "hd": "/hero/hd/frame_{n}.webp",
   "mobile": "/hero/d/frame_{n}.webp",
   "anchors": {
     "stakes": [
