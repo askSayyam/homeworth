@@ -4,6 +4,8 @@ A secure, full-stack AI web application. Pick a neighbourhood or drop a stake on
 
 **Course:** Web Engineering & AI, semester project · **Instructors:** Mr. Ammar Khan & Mr. Muhammad Abdullah
 
+**Live:** https://homeworth-web.vercel.app · **Project report:** [docs/REPORT.md](docs/REPORT.md)
+
 | Member | Roll number |
 |---|---|
 | Sayyam Satti |241431|
