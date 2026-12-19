@@ -18,6 +18,9 @@ type State = {
   manifest: FrameManifest | null;
 };
 
+/** below this width the hero fits the video around the house instead of covering the screen */
+export const PHONE_MAX = 760;
+
 const frameUrl = (pattern: string, i: number, pad: number) => pattern.replace("{n}", String(i + 1).padStart(pad, "0"));
 
 export function useFrameSequence(): State {
@@ -30,21 +33,20 @@ export function useFrameSequence(): State {
     let cancelled = false;
     const fonts = document.fonts?.ready ?? Promise.resolve();
 
-    // Phones keep the procedural drawing: the 16:9 video cropped to a tall
-    // screen would cut the house off, and it saves ~3 MB of downloads.
-    const narrow = window.innerWidth < 760;
     // "no-cache" revalidates the tiny manifest, so a stale cached 404 from
     // before the frames existed can't hide them
-    (narrow ? Promise.reject() : fetch("/hero/manifest.json", { cache: "no-cache" }))
+    fetch("/hero/manifest.json", { cache: "no-cache" })
       .then((r) => (r.ok ? (r.json() as Promise<FrameManifest>) : Promise.reject()))
       .then(async (m) => {
         if (cancelled) return;
         setManifest(m);
         frames.current = new Array(m.count).fill(null);
-        // 2560 px frames where the canvas needs them (retina laptops, big
-        // monitors); 1600 px everywhere else so nobody downloads extra
+        // phones get a light 1280 px set (the hero fits the house to the
+        // screen width there); retina laptops and big monitors get 2560 px;
+        // everything else 1600 px, so nobody downloads more than they need
         const physicalWidth = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
-        const pattern = m.hd && physicalWidth > 1700 ? m.hd : m.desktop;
+        const pattern =
+          window.innerWidth < PHONE_MAX ? m.mobile : m.hd && physicalWidth > 1700 ? m.hd : m.desktop;
         const priority = Array.from({ length: m.count }, (_, i) => i).filter((i) => i % 8 === 0 || i === m.count - 1);
         const rest = Array.from({ length: m.count }, (_, i) => i).filter((i) => !priority.includes(i));
         let done = 0;

@@ -11,7 +11,7 @@ import example from "@/data/example-home.json";
 import metrics from "@/data/metrics.snapshot.json";
 import { DimensionLine } from "@/components/DimensionLine";
 import { lockScroll } from "@/components/SmoothScroll";
-import { nearestFrame, useFrameSequence, type FrameManifest } from "@/hooks/useFrameSequence";
+import { nearestFrame, PHONE_MAX, useFrameSequence, type FrameManifest } from "@/hooks/useFrameSequence";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { count, money, moneyShort, num } from "@/lib/format";
 import { gsap, ScrollTrigger, SplitText, useGSAP } from "@/lib/gsap";
@@ -53,11 +53,25 @@ const cover = (fw: number, fh: number, vw: number, vh: number): Cover => {
   return { s, ox: (vw - fw * s) / 2, oy: (vh - fh * s) / 2 };
 };
 
+/**
+ * Where the video frame goes. Wide screens: cover the viewport. Phones: a
+ * 16:9 frame covering a tall screen would crop the house to its middle, so
+ * instead the frame is sized to the house (which spans about x 0.34–0.87 of
+ * the frame, centred near 0.605, 0.55) and placed above the form.
+ */
+const fit = (fw: number, fh: number, vw: number, vh: number): Cover => {
+  if (vw >= PHONE_MAX) return cover(fw, fh, vw, vh);
+  const s = vw / (0.62 * fw);
+  return { s, ox: vw / 2 - 0.605 * fw * s, oy: vh * 0.42 - 0.55 * fh * s };
+};
+
+const INK = "#121614";
+
 /** manifest anchors are normalised frame coordinates (0..1) */
 function frameAnchors(m: FrameManifest & { anchors?: Record<string, number[] | number[][]> }, vw: number, vh: number): Anchors | null {
   const a = m.anchors;
   if (!a) return null;
-  const c = cover(m.width, m.height, vw, vh);
+  const c = fit(m.width, m.height, vw, vh);
   const map = ([x, y]: number[]): Pt => ({ x: c.ox + x * m.width * c.s, y: c.oy + y * m.height * c.s });
   return {
     stakes: (a.stakes as number[][]).map(map),
@@ -132,8 +146,29 @@ export function HeroScroll() {
         const i = Math.round(p * (seq.manifest.count - 1));
         const img = nearestFrame(seq.frames.current ?? [], i);
         if (img) {
-          const k = cover(img.naturalWidth, img.naturalHeight, vp.w, vp.h);
-          ctx.drawImage(img, k.ox, k.oy, img.naturalWidth * k.s, img.naturalHeight * k.s);
+          const k = fit(img.naturalWidth, img.naturalHeight, vp.w, vp.h);
+          const w = img.naturalWidth * k.s;
+          const h = img.naturalHeight * k.s;
+          if (vp.w < PHONE_MAX) {
+            // the frame is shorter than the screen: fill around it with the
+            // page colour and fade its top and bottom edges into it
+            ctx.fillStyle = INK;
+            ctx.fillRect(0, 0, vp.w, vp.h);
+            ctx.drawImage(img, k.ox, k.oy, w, h);
+            const feather = Math.min(56, h * 0.18);
+            const top = ctx.createLinearGradient(0, k.oy, 0, k.oy + feather);
+            top.addColorStop(0, INK);
+            top.addColorStop(1, "rgba(18,22,20,0)");
+            ctx.fillStyle = top;
+            ctx.fillRect(0, k.oy - 1, vp.w, feather + 1);
+            const bottom = ctx.createLinearGradient(0, k.oy + h - feather, 0, k.oy + h);
+            bottom.addColorStop(0, "rgba(18,22,20,0)");
+            bottom.addColorStop(1, INK);
+            ctx.fillStyle = bottom;
+            ctx.fillRect(0, k.oy + h - feather, vp.w, feather + 1);
+          } else {
+            ctx.drawImage(img, k.ox, k.oy, w, h);
+          }
         }
       } else {
         drawScene(ctx, vp.w, vp.h, p, time / 1000);
@@ -235,6 +270,10 @@ export function HeroScroll() {
   );
 
   const ready = seq.mode !== "loading";
+  // on phones the roof and stake labels run toward the right edge instead of
+  // sideways off the screen
+  const narrow = !!vp && vp.w < PHONE_MAX;
+  const edge = (vp?.w ?? 0) - 12;
   const coverage = metrics.metrics.interval_coverage;
 
   return (
@@ -252,24 +291,48 @@ export function HeroScroll() {
         {/* survey callouts */}
         {anchors && !reduced && (
           <svg className="pointer-events-none absolute inset-0 h-full w-full text-vellum" aria-hidden>
-            <DimensionLine data-callout="area" a={anchors.area[0]} b={anchors.area[1]} label={`${count(f.sqft_living)} ft²`} sub="living area" labelSide="below" />
-            <DimensionLine data-callout="height" a={anchors.height[0]} b={anchors.height[1]} label={`${f.floors} floors · grade ${f.grade}/13`} labelSide="below" />
-            <g data-callout="roof" stroke="currentColor" fill="none">
-              <line data-draw x1={anchors.roof.x} y1={anchors.roof.y} x2={anchors.roof.x - 70} y2={anchors.roof.y - 70} pathLength={1} />
-              <line data-draw x1={anchors.roof.x - 70} y1={anchors.roof.y - 70} x2={anchors.roof.x - 210} y2={anchors.roof.y - 70} pathLength={1} />
-              <text data-label x={anchors.roof.x - 210} y={anchors.roof.y - 80} fill="currentColor" stroke="none" className="num" fontSize={13}>
-                Built {f.yr_built} · {f.bedrooms} bed · {f.bathrooms} bath
-              </text>
-            </g>
+            <DimensionLine data-callout="area" a={anchors.area[0]} b={anchors.area[1]} label={`${count(f.sqft_living)} ft²`} sub="living area" labelSide="below" size={narrow ? 11 : 13} />
+            <DimensionLine data-callout="height" a={anchors.height[0]} b={anchors.height[1]} label={`${f.floors} floors · grade ${f.grade}/13`} labelSide="below" size={narrow ? 10 : 13} />
+            {narrow ? (
+              <g data-callout="roof" stroke="currentColor" fill="none">
+                <line data-draw x1={anchors.roof.x} y1={anchors.roof.y} x2={anchors.roof.x + 40} y2={anchors.roof.y - 50} pathLength={1} />
+                <line data-draw x1={anchors.roof.x + 40} y1={anchors.roof.y - 50} x2={edge} y2={anchors.roof.y - 50} pathLength={1} />
+                <text data-label x={edge} y={anchors.roof.y - 58} textAnchor="end" fill="currentColor" stroke="none" className="num" fontSize={11}>
+                  Built {f.yr_built} · {f.bedrooms} bed · {f.bathrooms} bath
+                </text>
+              </g>
+            ) : (
+              <g data-callout="roof" stroke="currentColor" fill="none">
+                <line data-draw x1={anchors.roof.x} y1={anchors.roof.y} x2={anchors.roof.x - 70} y2={anchors.roof.y - 70} pathLength={1} />
+                <line data-draw x1={anchors.roof.x - 70} y1={anchors.roof.y - 70} x2={anchors.roof.x - 210} y2={anchors.roof.y - 70} pathLength={1} />
+                <text data-label x={anchors.roof.x - 210} y={anchors.roof.y - 80} fill="currentColor" stroke="none" className="num" fontSize={13}>
+                  Built {f.yr_built} · {f.bedrooms} bed · {f.bathrooms} bath
+                </text>
+              </g>
+            )}
             <g data-callout="stake" stroke="#ff3e8a" fill="none">
-              <circle data-draw cx={anchors.stake.x} cy={anchors.stake.y} r={14} pathLength={1} />
-              <line data-draw x1={anchors.stake.x + 14} y1={anchors.stake.y + 6} x2={anchors.stake.x + 70} y2={anchors.stake.y + 46} pathLength={1} />
-              <text data-label x={anchors.stake.x + 76} y={anchors.stake.y + 50} fill="#ff3e8a" stroke="none" className="num" fontSize={13}>
-                {f.lat.toFixed(4)}° N, {Math.abs(f.long).toFixed(4)}° W
-              </text>
-              <text data-label x={anchors.stake.x + 76} y={anchors.stake.y + 68} fill="#eef0ec" stroke="none" fontSize={12} opacity={0.75}>
-                {num(km, 1)} km to downtown Seattle · {example.area}
-              </text>
+              <circle data-draw cx={anchors.stake.x} cy={anchors.stake.y} r={narrow ? 10 : 14} pathLength={1} />
+              {narrow ? (
+                <>
+                  <line data-draw x1={anchors.stake.x + 8} y1={anchors.stake.y + 7} x2={anchors.stake.x + 30} y2={anchors.stake.y + 36} pathLength={1} />
+                  <text data-label x={edge} y={anchors.stake.y + 50} textAnchor="end" fill="#ff3e8a" stroke="none" className="num" fontSize={11}>
+                    {f.lat.toFixed(4)}° N, {Math.abs(f.long).toFixed(4)}° W
+                  </text>
+                  <text data-label x={edge} y={anchors.stake.y + 66} textAnchor="end" fill="#eef0ec" stroke="none" fontSize={11} opacity={0.75}>
+                    {num(km, 1)} km to downtown Seattle · {example.area}
+                  </text>
+                </>
+              ) : (
+                <>
+                  <line data-draw x1={anchors.stake.x + 14} y1={anchors.stake.y + 6} x2={anchors.stake.x + 70} y2={anchors.stake.y + 46} pathLength={1} />
+                  <text data-label x={anchors.stake.x + 76} y={anchors.stake.y + 50} fill="#ff3e8a" stroke="none" className="num" fontSize={13}>
+                    {f.lat.toFixed(4)}° N, {Math.abs(f.long).toFixed(4)}° W
+                  </text>
+                  <text data-label x={anchors.stake.x + 76} y={anchors.stake.y + 68} fill="#eef0ec" stroke="none" fontSize={12} opacity={0.75}>
+                    {num(km, 1)} km to downtown Seattle · {example.area}
+                  </text>
+                </>
+              )}
             </g>
           </svg>
         )}

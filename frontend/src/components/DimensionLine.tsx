@@ -16,9 +16,11 @@ type Props = {
   color?: string;
   labelSide?: "above" | "below";
   tick?: number;
+  /** label font size in px; the sub-label is 2 px smaller */
+  size?: number;
 } & Omit<SVGProps<SVGGElement>, "children">;
 
-export function DimensionLine({ a, b, label, sub, color = "currentColor", labelSide = "above", tick = 7, ...rest }: Props) {
+export function DimensionLine({ a, b, label, sub, color = "currentColor", labelSide = "above", tick = 7, size = 13, ...rest }: Props) {
   const ang = Math.atan2(b.y - a.y, b.x - a.x);
   const deg = (ang * 180) / Math.PI;
   const upright = deg > 90 || deg < -90 ? deg + 180 : deg;
@@ -33,11 +35,11 @@ export function DimensionLine({ a, b, label, sub, color = "currentColor", labelS
       <line data-draw x1={b.x - nx} y1={b.y - ny} x2={b.x + nx} y2={b.y + ny} pathLength={1} strokeWidth={1.75} />
       {label && (
         <g transform={`translate(${mid.x} ${mid.y}) rotate(${upright})`} stroke="none">
-          <text data-label y={off} textAnchor="middle" fill={color} className="num" fontSize={13} fontWeight={500}>
+          <text data-label y={off} textAnchor="middle" fill={color} className="num" fontSize={size} fontWeight={500}>
             {label}
           </text>
           {sub && (
-            <text data-label y={off + (labelSide === "above" ? -16 : 16)} textAnchor="middle" fill={color} opacity={0.7} fontSize={11} style={{ fontFamily: "var(--font-sans)" }}>
+            <text data-label y={off + (labelSide === "above" ? -(size + 3) : size + 3)} textAnchor="middle" fill={color} opacity={0.7} fontSize={size - 2} style={{ fontFamily: "var(--font-sans)" }}>
               {sub}
             </text>
           )}

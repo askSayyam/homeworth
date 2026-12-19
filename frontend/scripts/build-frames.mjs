@@ -9,8 +9,8 @@
  * Writes two WebP sets plus public/hero/manifest.json:
  *   public/hero/d/   1600 px wide, for ordinary laptop screens
  *   public/hero/hd/  2560 px wide, for high-density and large screens
- * Phones keep the procedural survey drawing, because a 16:9 frame cropped
- * to a tall phone would cut the house off.
+ *   public/hero/m/   1280 px wide, for phones (fitted around the house
+ *                    rather than cropped to fill the tall screen)
  */
 import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, readdirSync, statSync, writeFileSync } from "node:fs";
@@ -41,8 +41,10 @@ if (fromFrames) {
 
 function extract(dir, width, quality) {
   const target = `${out}/${dir}`;
-  rmSync(target, { recursive: true, force: true });
+  // empty the folder rather than deleting it (Windows refuses to remove a
+  // folder some process has open as its working directory)
   mkdirSync(target, { recursive: true });
+  for (const f of readdirSync(target)) rmSync(`${target}/${f}`, { recursive: true, force: true });
   execFileSync(
     ffmpeg,
     ["-v", "error", "-y", ...inputArgs, "-vf", `${fpsFilter}scale=${width}:-2:flags=lanczos`, "-frames:v", String(count), "-c:v", "libwebp", "-quality", String(quality), "-preset", "photo", `${target}/frame_%04d.webp`],
@@ -51,10 +53,10 @@ function extract(dir, width, quality) {
   return readdirSync(target).length;
 }
 
-rmSync(`${out}/m`, { recursive: true, force: true }); // phones use the procedural drawing
 const n = extract("d", 1600, 90);
 const nHd = extract("hd", 2560, 88);
-if (n !== nHd) throw new Error(`frame sets differ: ${n} vs ${nHd}`);
+const nM = extract("m", 1280, 85);
+if (n !== nHd || n !== nM) throw new Error(`frame sets differ: ${n} / ${nHd} / ${nM}`);
 
 // keep hand-measured anchors from an earlier run: they only change if the
 // camera framing of the video changes
@@ -70,7 +72,7 @@ writeFileSync(
       pad: 4,
       desktop: "/hero/d/frame_{n}.webp",
       hd: "/hero/hd/frame_{n}.webp",
-      mobile: "/hero/d/frame_{n}.webp",
+      mobile: "/hero/m/frame_{n}.webp",
       // normalised (0–1) frame positions: the stakes from frame_0001, the
       // house (area, height, roof, stake) from the last frame
       anchors: previous.anchors ?? null,
@@ -80,4 +82,4 @@ writeFileSync(
     2,
   ),
 );
-console.log(`wrote ${n} frames to public/hero/d and public/hero/hd`);
+console.log(`wrote ${n} frames to public/hero/d, hd and m`);
